@@ -1,0 +1,35 @@
+name: iceberg-interop
+x-common: &common
+  user: root
+  volumes:
+    - warehouse:/warehouse
+    - ./out:/out
+services:
+  rest:
+    image: apache/iceberg-rest-fixture@sha256:3b8d2bad0d18246be25993550b2a81bd025c578e1f15d86e01c57b95dff2bef8
+    <<: *common
+    environment:
+      CATALOG_WAREHOUSE: file:///warehouse
+      CATALOG_IO__IMPL: org.apache.iceberg.hadoop.HadoopFileIO
+  spark:
+    build: ./spark
+    <<: *common
+    depends_on: [rest]
+  rust:
+    build:
+      context: ./rust-writer
+      args:
+        RUST_REV: ${RUST_REV:-}
+    image: iceberg-interop-rust:${RUST_TAG:-release}
+    <<: *common
+    depends_on: [rest]
+  pyiceberg:
+    build: ./pyreader
+    <<: *common
+    depends_on: [rest]
+  duckdb:
+    build: ./duckreader
+    <<: *common
+    depends_on: [rest]
+volumes:
+  warehouse:

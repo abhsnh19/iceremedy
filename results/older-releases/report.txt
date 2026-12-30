@@ -1,0 +1,39 @@
+40 tables, 3332 questions
+py-0.5.1 {'full read wrong': 15, 'ok': 2596, 'wrong only with history': 736} | tables 21 | silent 0 | {'is_null': 42, 'not_null': 42, 'eq': 91, 'gt': 83, 'lt': 82, 'ne': 72, 'in': 94, 'not_in': 63, 'le': 84, 'ge': 83}
+py-0.6.1 {'full read wrong': 0, 'ok': 3118, 'wrong only with history': 214} | tables 12 | silent 0 | {'eq': 35, 'gt': 36, 'lt': 35, 'in': 36, 'le': 36, 'ge': 36}
+py-0.7.1 {'full read wrong': 0, 'ok': 3118, 'wrong only with history': 214} | tables 12 | silent 0 | {'eq': 35, 'gt': 36, 'lt': 35, 'in': 36, 'le': 36, 'ge': 36}
+py-0.8.1 {'full read wrong': 0, 'ok': 3118, 'wrong only with history': 214} | tables 12 | silent 0 | {'eq': 35, 'gt': 36, 'lt': 35, 'in': 36, 'le': 36, 'ge': 36}
+py-0.9.1 {'full read wrong': 0, 'ok': 3118, 'wrong only with history': 214} | tables 12 | silent 0 | {'eq': 35, 'gt': 36, 'lt': 35, 'in': 36, 'le': 36, 'ge': 36}
+py-0.10.0 {'full read wrong': 0, 'ok': 3046, 'wrong only with history': 286} | tables 18 | silent 72 | {'eq': 35, 'gt': 36, 'lt': 35, 'ne': 72, 'in': 36, 'le': 36, 'ge': 36}
+py-0.11.1 {'full read wrong': 0, 'ok': 3046, 'wrong only with history': 286} | tables 18 | silent 72 | {'eq': 35, 'gt': 36, 'lt': 35, 'ne': 72, 'in': 36, 'le': 36, 'ge': 36}
+py-0.12.0 {'full read wrong': 0, 'ok': 3260, 'wrong only with history': 72} | tables 16 | silent 72 | {'ne': 72}
+rust-0.3.0 {'full read wrong': 36, 'ok': 446, 'wrong on both': 2405, 'wrong only with history': 480, 'wrong only on clean': 1} | tables 20 | silent 224 | {'is_null': 30, 'not_null': 37, 'eq': 48, 'lt': 60, 'le': 54, 'gt': 50, 'not_in': 53, 'ne': 52, 'ge': 47, 'in': 49}
+       ('not_in wrong rows', 216)
+       ('eq wrong rows', 215)
+       ('ne wrong rows', 214)
+rust-0.4.0 {'full read wrong': 29, 'ok': 1203, 'wrong on both': 1437, 'wrong only with history': 692} | tables 27 | silent 165 | {'is_null': 42, 'not_null': 42, 'eq': 69, 'gt': 69, 'lt': 93, 'ne': 67, 'in': 59, 'not_in': 88, 'le': 89, 'ge': 74}
+       ('in wrong rows', 122)
+       ('not_in wrong rows', 117)
+       ('ne wrong rows', 99)
+rust-0.5.1 {'full read wrong': 26, 'ok': 2189, 'wrong only with history': 455, 'wrong on both': 688} | tables 24 | silent 238 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 77, 'in': 42, 'not_in': 70, 'le': 80, 'ge': 45, 'eq': 21, 'ne': 21}
+       ("eq DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("gt DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("ne DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+rust-0.6.0 {'full read wrong': 25, 'ok': 2189, 'wrong only with history': 455, 'wrong on both': 688} | tables 24 | silent 238 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 77, 'in': 42, 'not_in': 70, 'le': 80, 'ge': 45, 'eq': 21, 'ne': 21}
+       ("eq DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("gt DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("ne DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+rust-0.7.0 {'full read wrong': 25, 'ok': 2189, 'wrong only with history': 455, 'wrong on both': 688} | tables 24 | silent 238 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 77, 'in': 42, 'not_in': 70, 'le': 80, 'ge': 45, 'eq': 21, 'ne': 21}
+       ("eq DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("gt DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("ne DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+rust-0.8.0 {'full read wrong': 16, 'ok': 2189, 'wrong only with history': 455, 'wrong on both': 688} | tables 24 | silent 238 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 77, 'in': 42, 'not_in': 70, 'le': 80, 'ge': 45, 'eq': 21, 'ne': 21}
+       ("eq DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("gt DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("ne DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+rust-0.9.1 {'full read wrong': 16, 'ok': 2189, 'wrong only with history': 455, 'wrong on both': 688} | tables 24 | silent 238 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 77, 'in': 42, 'not_in': 70, 'le': 80, 'ge': 45, 'eq': 21, 'ne': 21}
+       ("eq DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("gt DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+       ("ne DataInvalid => Can't convert datum from decimal(38,2) type to decimal(13,2) type.", 42)
+rust-0.10.1 {'full read wrong': 16, 'ok': 2833, 'wrong only with history': 499} | tables 25 | silent 282 | {'is_null': 27, 'not_null': 27, 'gt': 45, 'lt': 92, 'in': 42, 'not_in': 84, 'le': 95, 'ge': 45, 'eq': 21, 'ne': 21}
+rust-0.11.0 {'full read wrong': 16, 'ok': 2857, 'wrong only with history': 475} | tables 25 | silent 282 | {'is_null': 27, 'not_null': 27, 'gt': 42, 'lt': 89, 'in': 39, 'not_in': 81, 'le': 92, 'ge': 42, 'eq': 18, 'ne': 18}

@@ -1,0 +1,2402 @@
+[
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-03/part-00000-0b2f1dc9-9663-4a45-b566-d390f3e31b15-c000.snappy.parquet",
+  "name": "2009-01-03_part-00000-0b2f1dc9-9663-4a45-b566-d390f3e31b15-c000.snappy.parquet",
+  "size": 10128,
+  "sha256": "d95d972e20b6a347234f6d2a4b5e035b7072930527f41912c02ec713b6b43431"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-09/part-00000-d26a2cfd-6464-4c75-872d-fbaf830b9ff9-c000.snappy.parquet",
+  "name": "2009-01-09_part-00000-d26a2cfd-6464-4c75-872d-fbaf830b9ff9-c000.snappy.parquet",
+  "size": 14631,
+  "sha256": "072ac60fdb1ce76d370858c8e519a064a67346a550218ff6354740f77f1199ad"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-10/part-00000-0b099ae1-5381-4f26-83de-58c30f089d8d-c000.snappy.parquet",
+  "name": "2009-01-10_part-00000-0b099ae1-5381-4f26-83de-58c30f089d8d-c000.snappy.parquet",
+  "size": 36884,
+  "sha256": "74ff328ee07dcf786aed4bb7a48b1501bb73551d42802526c9d58c013e0cdeb1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-11/part-00000-4260da4b-84e9-440c-9445-42e245ade897-c000.snappy.parquet",
+  "name": "2009-01-11_part-00000-4260da4b-84e9-440c-9445-42e245ade897-c000.snappy.parquet",
+  "size": 52130,
+  "sha256": "40bd4913b5d1a5a1be40a05dc0f1c0eaa06603da3f5745538d9fe3c85fb19966"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-12/part-00000-ddbf585b-1fa0-486d-9f47-0c580b5ebf34-c000.snappy.parquet",
+  "name": "2009-01-12_part-00000-ddbf585b-1fa0-486d-9f47-0c580b5ebf34-c000.snappy.parquet",
+  "size": 63684,
+  "sha256": "0e23814a467f1c1c871813bf2db2fe311a1406fdf2b274831ec980917eaab5ae"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-13/part-00000-6192ff53-14a9-4d02-9eff-d5b435726890-c000.snappy.parquet",
+  "name": "2009-01-13_part-00000-6192ff53-14a9-4d02-9eff-d5b435726890-c000.snappy.parquet",
+  "size": 66149,
+  "sha256": "4d00c5439abb9aa6fca85d72eb6fb90f6f95d1520e96002192dfbaa5034fbae8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-14/part-00000-c786b84e-8422-4be2-b6e0-88abb20e5be0-c000.snappy.parquet",
+  "name": "2009-01-14_part-00000-c786b84e-8422-4be2-b6e0-88abb20e5be0-c000.snappy.parquet",
+  "size": 75357,
+  "sha256": "120e92fd4cb6329d196b0924e6ec9f03e73ca0d01b16a0a36187d0f811924cb2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-15/part-00000-44a8b890-0b72-4548-9dd8-5e4844a46c0e-c000.snappy.parquet",
+  "name": "2009-01-15_part-00000-44a8b890-0b72-4548-9dd8-5e4844a46c0e-c000.snappy.parquet",
+  "size": 81801,
+  "sha256": "3e299dce9e3ba8ed24bdb592404c348a33fec8a628c241b913c5e198fd9b4adc"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-16/part-00000-4442bdda-118b-4dc6-9206-af724ee157b4-c000.snappy.parquet",
+  "name": "2009-01-16_part-00000-4442bdda-118b-4dc6-9206-af724ee157b4-c000.snappy.parquet",
+  "size": 66248,
+  "sha256": "23c0e9c1e8abddd7cd2b5afef76164fd837f59776e2f8f1a3a34c15bd96cf77b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-17/part-00000-7f61abe5-108f-41c7-b470-d1524e099ac8-c000.snappy.parquet",
+  "name": "2009-01-17_part-00000-7f61abe5-108f-41c7-b470-d1524e099ac8-c000.snappy.parquet",
+  "size": 59628,
+  "sha256": "019e7982b522d5a992c722fbcfa91d9bfc575448ce34ec0c87028a5f8a4a54e6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-18/part-00000-48f1e041-5e46-4802-b56e-38780a3ec30a-c000.snappy.parquet",
+  "name": "2009-01-18_part-00000-48f1e041-5e46-4802-b56e-38780a3ec30a-c000.snappy.parquet",
+  "size": 64611,
+  "sha256": "450b725250e3b426df0dd241f68e35043ab1b7a53f0e1324f8c0b3d921f097f0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-19/part-00000-2bfbb015-04ba-400e-b938-0e332791b1fa-c000.snappy.parquet",
+  "name": "2009-01-19_part-00000-2bfbb015-04ba-400e-b938-0e332791b1fa-c000.snappy.parquet",
+  "size": 74055,
+  "sha256": "1d50bfbc6f94835737803d93d235052c215ff6c305001a3b73d2e0d32237c4c9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-20/part-00000-f2df08c0-3b6e-4333-9c09-4d70e6fcccd5-c000.snappy.parquet",
+  "name": "2009-01-20_part-00000-f2df08c0-3b6e-4333-9c09-4d70e6fcccd5-c000.snappy.parquet",
+  "size": 70075,
+  "sha256": "3f830293ea193c51c1e627c502fd09e4a9438eb000f6808f1f99d45f2327f4e7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-21/part-00000-2636e8ce-5931-4ba3-8fd6-42d05174a9fc-c000.snappy.parquet",
+  "name": "2009-01-21_part-00000-2636e8ce-5931-4ba3-8fd6-42d05174a9fc-c000.snappy.parquet",
+  "size": 62252,
+  "sha256": "5c0843c5f8a33ff0ab9d7c989541fa79de99322bb74c82b7135abdd656d0d4df"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-22/part-00000-8609d46b-3421-48b4-8578-fea6b7103d51-c000.snappy.parquet",
+  "name": "2009-01-22_part-00000-8609d46b-3421-48b4-8578-fea6b7103d51-c000.snappy.parquet",
+  "size": 60096,
+  "sha256": "b414fa6b4c78af9b14221e6cd77f6d930a69ceae3d230c5ee7d7f57dd6dd5922"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-23/part-00000-678711fe-dcfd-474b-b015-e1eea49b7358-c000.snappy.parquet",
+  "name": "2009-01-23_part-00000-678711fe-dcfd-474b-b015-e1eea49b7358-c000.snappy.parquet",
+  "size": 57113,
+  "sha256": "a6a8dac58877e8d9a0dee1b487276b1cb7cf2298b2db241f1a45452fa25a82ba"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-24/part-00000-8cccbd38-fbf9-4092-a1a4-ffbfbab2adaf-c000.snappy.parquet",
+  "name": "2009-01-24_part-00000-8cccbd38-fbf9-4092-a1a4-ffbfbab2adaf-c000.snappy.parquet",
+  "size": 111354,
+  "sha256": "21cdabdaccf3f8004a33ed893d673bb0516cad0fbf976b9ce178969e5a3145f9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-25/part-00000-84e9f0b2-7829-44e4-9b4e-50a8795ad65e-c000.snappy.parquet",
+  "name": "2009-01-25_part-00000-84e9f0b2-7829-44e4-9b4e-50a8795ad65e-c000.snappy.parquet",
+  "size": 104647,
+  "sha256": "1c98851f36546f4ae10b1a81a7d7de21783879216cfe97e7e8df997600b7aa95"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-26/part-00000-64d576cf-24b3-496b-81ac-6b4f7a0625bc-c000.snappy.parquet",
+  "name": "2009-01-26_part-00000-64d576cf-24b3-496b-81ac-6b4f7a0625bc-c000.snappy.parquet",
+  "size": 65910,
+  "sha256": "dc935c44d1dc00b3858b474b27f24ece40e5f3fca220112bf28fbca804a4ebd5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-27/part-00000-724fd178-6d16-44d2-a821-b5d15450a0a0-c000.snappy.parquet",
+  "name": "2009-01-27_part-00000-724fd178-6d16-44d2-a821-b5d15450a0a0-c000.snappy.parquet",
+  "size": 60125,
+  "sha256": "413c5dfe2495d920121184e952340eb5dabffdc0cb761697c8ba86ec034ab068"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-28/part-00000-24133e0a-649d-4179-b140-ddac5c7c417c-c000.snappy.parquet",
+  "name": "2009-01-28_part-00000-24133e0a-649d-4179-b140-ddac5c7c417c-c000.snappy.parquet",
+  "size": 61001,
+  "sha256": "9091a018e7ebe2e9bee7bf95d2303e4560e639343e6ff7cf6ca062002a4b9e1c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-29/part-00000-e26f07e6-ccb2-4dc3-bb72-71e5fdf3c655-c000.snappy.parquet",
+  "name": "2009-01-29_part-00000-e26f07e6-ccb2-4dc3-bb72-71e5fdf3c655-c000.snappy.parquet",
+  "size": 74822,
+  "sha256": "7fbea1dea72f138260e00aa02afcd4cf7419761f73d8235e0e4662f9bef0f744"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-30/part-00000-6e2b3998-236b-4723-96ba-d21ea7f58d93-c000.snappy.parquet",
+  "name": "2009-01-30_part-00000-6e2b3998-236b-4723-96ba-d21ea7f58d93-c000.snappy.parquet",
+  "size": 62953,
+  "sha256": "6ff818f64b34972684b6426c06ed50fb361c4418a48595111090c6199e886632"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-01-31/part-00000-5f801eeb-5132-4cf7-a882-d3b77119a01d-c000.snappy.parquet",
+  "name": "2009-01-31_part-00000-5f801eeb-5132-4cf7-a882-d3b77119a01d-c000.snappy.parquet",
+  "size": 85766,
+  "sha256": "57641a1f0321f0571124f84cb383fa91d206a32c0389802e377635d6758d17bd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-01/part-00000-e0cf0a78-b90f-422a-887f-c9cc0d2c0b57-c000.snappy.parquet",
+  "name": "2009-02-01_part-00000-e0cf0a78-b90f-422a-887f-c9cc0d2c0b57-c000.snappy.parquet",
+  "size": 67504,
+  "sha256": "91ca0933e7f44eb7a6b67b05f0c71e1166168ee5fea40babe0466388ef1c07ab"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-02/part-00000-8dd0a6f5-b0e0-4dcc-b115-4d2e9aa3e8cc-c000.snappy.parquet",
+  "name": "2009-02-02_part-00000-8dd0a6f5-b0e0-4dcc-b115-4d2e9aa3e8cc-c000.snappy.parquet",
+  "size": 75489,
+  "sha256": "76009391feeab3fc9089d5de550a0b530578507ea9b162720144d54ba6a6e442"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-03/part-00000-c8643d34-a07c-4635-bc80-b45e93a7f18d-c000.snappy.parquet",
+  "name": "2009-02-03_part-00000-c8643d34-a07c-4635-bc80-b45e93a7f18d-c000.snappy.parquet",
+  "size": 93749,
+  "sha256": "3fade1af68d494ce78aedbdac7bd01b8ebb6c4cf9e2f156a87e0ae65855f0f1e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-04/part-00000-d6c2ee49-ebc0-440d-96a5-9dc2118d2ef2-c000.snappy.parquet",
+  "name": "2009-02-04_part-00000-d6c2ee49-ebc0-440d-96a5-9dc2118d2ef2-c000.snappy.parquet",
+  "size": 64349,
+  "sha256": "6885796572a3391435ad5544464d7c8d72e755e473cc910d26504a76fe748cd0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-05/part-00000-cad2173e-c4ca-4d30-bc74-ca447b3d1af5-c000.snappy.parquet",
+  "name": "2009-02-05_part-00000-cad2173e-c4ca-4d30-bc74-ca447b3d1af5-c000.snappy.parquet",
+  "size": 67588,
+  "sha256": "cea995dfc986b2c1fd2c3dec9fe773ca0dad642fa314d92f47377feef289f97d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-06/part-00000-6c6dd364-0f28-48da-8adc-53294259603b-c000.snappy.parquet",
+  "name": "2009-02-06_part-00000-6c6dd364-0f28-48da-8adc-53294259603b-c000.snappy.parquet",
+  "size": 65680,
+  "sha256": "4a1ac8d2a407e091c81e867f85bccb0fa3a7b52988bb5462e4a9283cac1c3424"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-07/part-00000-a5f8a47d-1463-4397-a052-876cf664f76f-c000.snappy.parquet",
+  "name": "2009-02-07_part-00000-a5f8a47d-1463-4397-a052-876cf664f76f-c000.snappy.parquet",
+  "size": 84743,
+  "sha256": "41e7700e212b7fae1e49b5726013aa8d3ad783b315da71d6fd25b2bbd673b8df"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-08/part-00000-67c54382-a2dc-40ed-adff-1e44dacd08ee-c000.snappy.parquet",
+  "name": "2009-02-08_part-00000-67c54382-a2dc-40ed-adff-1e44dacd08ee-c000.snappy.parquet",
+  "size": 80383,
+  "sha256": "6c0914e650002d3f00a4ffc8ccaf745685ed3d4242b3eacd53aa5cf78edc79bb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-09/part-00000-0ccffc3e-39ba-4791-b475-ce0b430d8695-c000.snappy.parquet",
+  "name": "2009-02-09_part-00000-0ccffc3e-39ba-4791-b475-ce0b430d8695-c000.snappy.parquet",
+  "size": 92286,
+  "sha256": "0856b268f2633b8a32b2dbf7c6b0e76c289a743e40c72a6bbfbdcfe335f84fad"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-10/part-00000-f828a55d-e40d-411d-9770-49573218ba5a-c000.snappy.parquet",
+  "name": "2009-02-10_part-00000-f828a55d-e40d-411d-9770-49573218ba5a-c000.snappy.parquet",
+  "size": 64477,
+  "sha256": "750dbd3bab3ea49afc04ba01f89fdeac895d0627d2d4b0ac936eaa5c6e48073b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-11/part-00000-7c43e996-cd8d-4969-85c6-707789c0afc5-c000.snappy.parquet",
+  "name": "2009-02-11_part-00000-7c43e996-cd8d-4969-85c6-707789c0afc5-c000.snappy.parquet",
+  "size": 81829,
+  "sha256": "315727a54498d6cdd654536084364b685b9da720078b374434a63ddcfd0383db"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-12/part-00000-463b168d-1aaf-4ebc-948c-2e96cb520168-c000.snappy.parquet",
+  "name": "2009-02-12_part-00000-463b168d-1aaf-4ebc-948c-2e96cb520168-c000.snappy.parquet",
+  "size": 64303,
+  "sha256": "602f1dd64eadf831601d50450260dbda88a69cf5853ae74aec05f20ba114f29c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-13/part-00000-4ce892ed-9b16-4e33-891a-2335703ff603-c000.snappy.parquet",
+  "name": "2009-02-13_part-00000-4ce892ed-9b16-4e33-891a-2335703ff603-c000.snappy.parquet",
+  "size": 66558,
+  "sha256": "6becf9533014f17b8ae9b529e540fcfcfb8c3f868ea86426b215ff17abaafad1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-14/part-00000-bd613ee0-319e-43f5-bc63-b6e191df05f1-c000.snappy.parquet",
+  "name": "2009-02-14_part-00000-bd613ee0-319e-43f5-bc63-b6e191df05f1-c000.snappy.parquet",
+  "size": 72310,
+  "sha256": "0213fa4aedd286603b79e4f9c692aaab9a3cd4b088260f9063e1aff52c8a4088"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-15/part-00000-8998fd40-68c4-4eda-9560-5642dd0aff8e-c000.snappy.parquet",
+  "name": "2009-02-15_part-00000-8998fd40-68c4-4eda-9560-5642dd0aff8e-c000.snappy.parquet",
+  "size": 79662,
+  "sha256": "c8d8fa192c0b1e90a8b92a15c66a25b4227c4589be39047b181521e398531dad"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-16/part-00000-3dd6d6a5-202a-4e99-91fc-3a8b458a3da7-c000.snappy.parquet",
+  "name": "2009-02-16_part-00000-3dd6d6a5-202a-4e99-91fc-3a8b458a3da7-c000.snappy.parquet",
+  "size": 81541,
+  "sha256": "25ff179fadc46f9b1a79b3bf13e814a48c5d74f072fe7b32b64691df19792494"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-17/part-00000-abc3adf2-361b-49af-9be5-9b8c0948b6ac-c000.snappy.parquet",
+  "name": "2009-02-17_part-00000-abc3adf2-361b-49af-9be5-9b8c0948b6ac-c000.snappy.parquet",
+  "size": 62967,
+  "sha256": "1edbe8c7af8a4d8105d9e9b7ba048f22476b172bea7fb2c5f04507e77b5a0bec"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-18/part-00000-2f2f6414-c3d9-4c6e-9808-a0ed662d0944-c000.snappy.parquet",
+  "name": "2009-02-18_part-00000-2f2f6414-c3d9-4c6e-9808-a0ed662d0944-c000.snappy.parquet",
+  "size": 63856,
+  "sha256": "56ae1b059248172208c3b69a68ee18d433e5a9785bc59f8cd9f45458aaeab47c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-19/part-00000-e8daeffd-6d6b-48ce-9375-3f1f70ac2f2b-c000.snappy.parquet",
+  "name": "2009-02-19_part-00000-e8daeffd-6d6b-48ce-9375-3f1f70ac2f2b-c000.snappy.parquet",
+  "size": 77598,
+  "sha256": "b8beefdd709485685cdba74ae0b7fa891837beeeab72fb9ab71d1350b9499d4b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-20/part-00000-feec17c0-266b-4b6f-8bba-c75825c539be-c000.snappy.parquet",
+  "name": "2009-02-20_part-00000-feec17c0-266b-4b6f-8bba-c75825c539be-c000.snappy.parquet",
+  "size": 65725,
+  "sha256": "0116a1f7c9af154720ee1cb0c53e084ebc7bd9a782c00696196f0fac8640edf7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-21/part-00000-b0f8c4ea-7e63-44e8-8ee1-c9cfdcfa62ea-c000.snappy.parquet",
+  "name": "2009-02-21_part-00000-b0f8c4ea-7e63-44e8-8ee1-c9cfdcfa62ea-c000.snappy.parquet",
+  "size": 61982,
+  "sha256": "2631f881baaabb5cc4eb14933c5ff95a2ce09f609bdf9ca7f43264827e56e840"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-22/part-00000-05108cb1-afa3-4a3f-82d4-d6af1231d6e5-c000.snappy.parquet",
+  "name": "2009-02-22_part-00000-05108cb1-afa3-4a3f-82d4-d6af1231d6e5-c000.snappy.parquet",
+  "size": 75837,
+  "sha256": "57c46cbf775beb2bcc41bf5b07cf516ba2a79ffaa8692d2695d25c5c82aba5eb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-23/part-00000-49b822b5-9414-4cb7-87c6-5e5db5caff4a-c000.snappy.parquet",
+  "name": "2009-02-23_part-00000-49b822b5-9414-4cb7-87c6-5e5db5caff4a-c000.snappy.parquet",
+  "size": 58754,
+  "sha256": "44139ac62d478a5c24545f48dfa68eecd09225583de41c9ec6c621e68418d0bb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-24/part-00000-8bdd5edb-f6f6-4942-9543-f202ee14f3d6-c000.snappy.parquet",
+  "name": "2009-02-24_part-00000-8bdd5edb-f6f6-4942-9543-f202ee14f3d6-c000.snappy.parquet",
+  "size": 58248,
+  "sha256": "501e51f36c0cd5928307ad8aa087ee4d5226cbe80373ad8fac81fbada2bd0a95"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-25/part-00000-78d41397-b4f1-4abe-a5ef-72513c92b91c-c000.snappy.parquet",
+  "name": "2009-02-25_part-00000-78d41397-b4f1-4abe-a5ef-72513c92b91c-c000.snappy.parquet",
+  "size": 57781,
+  "sha256": "6e78b198571c99a2c82a7331f328e64905bbc395261a392f3fb3bc2b75d15de1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-26/part-00000-971ec4ad-75a8-45ea-9c19-dc254ebeb806-c000.snappy.parquet",
+  "name": "2009-02-26_part-00000-971ec4ad-75a8-45ea-9c19-dc254ebeb806-c000.snappy.parquet",
+  "size": 58704,
+  "sha256": "7d8bcbfafc2fb921195ea9fb57ca784dfc1ff4f867ec2a8cabcda9ebcde204be"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-27/part-00000-8c792304-ad8b-4f74-9198-e26473b538c5-c000.snappy.parquet",
+  "name": "2009-02-27_part-00000-8c792304-ad8b-4f74-9198-e26473b538c5-c000.snappy.parquet",
+  "size": 80377,
+  "sha256": "f478beec4d56bcbc809ba289aae36fec39e09f421d5753840b9f11cc1cf5bb48"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-02-28/part-00000-31726692-f2fc-4f1a-9418-22dedbbd71c0-c000.snappy.parquet",
+  "name": "2009-02-28_part-00000-31726692-f2fc-4f1a-9418-22dedbbd71c0-c000.snappy.parquet",
+  "size": 62741,
+  "sha256": "005b26ed4ca8a6e3f27c3a4159582bbd4e69a19000352e4e7448eaacfce8ecb6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-01/part-00000-c3c75111-80ef-4212-a782-3380b7aea1ff-c000.snappy.parquet",
+  "name": "2009-03-01_part-00000-c3c75111-80ef-4212-a782-3380b7aea1ff-c000.snappy.parquet",
+  "size": 57778,
+  "sha256": "bef4b1c13d7fb4b08685ecd166a5c4cb38e1f36c76dc04646dc214fbb0ff946e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-02/part-00000-1e5cd9a8-faeb-48bb-bb6d-69122f2b0de1-c000.snappy.parquet",
+  "name": "2009-03-02_part-00000-1e5cd9a8-faeb-48bb-bb6d-69122f2b0de1-c000.snappy.parquet",
+  "size": 59164,
+  "sha256": "cae6de3de06da9d8403a51676722c70f3782c7226fee3ce4ce4cd12a7d69815f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-03/part-00000-494b65ca-4a81-44bc-98bf-8ed0c06b5bac-c000.snappy.parquet",
+  "name": "2009-03-03_part-00000-494b65ca-4a81-44bc-98bf-8ed0c06b5bac-c000.snappy.parquet",
+  "size": 66417,
+  "sha256": "cd7512de11ba34de0c4225230b5bede20ede704c63e6adb41166103cb9da77f8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-04/part-00000-5a20d3ac-11c4-4b95-aced-f0d984cc3412-c000.snappy.parquet",
+  "name": "2009-03-04_part-00000-5a20d3ac-11c4-4b95-aced-f0d984cc3412-c000.snappy.parquet",
+  "size": 72111,
+  "sha256": "1209875115b37f72216390d7c8a52dbfba15c2674b84b5cd7986d8f7ec7a4f05"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-05/part-00000-b23eef74-1f6b-4392-bbd4-f1c3d9f062cd-c000.snappy.parquet",
+  "name": "2009-03-05_part-00000-b23eef74-1f6b-4392-bbd4-f1c3d9f062cd-c000.snappy.parquet",
+  "size": 69307,
+  "sha256": "28467a59aae6c8275fc51108504ea079e17afdb320192619192182f8fddba5c2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-06/part-00000-42138cb4-da9f-4fd0-81fa-671d6c084b80-c000.snappy.parquet",
+  "name": "2009-03-06_part-00000-42138cb4-da9f-4fd0-81fa-671d6c084b80-c000.snappy.parquet",
+  "size": 63113,
+  "sha256": "1b1592eedeaa023224a94014b47cec91f021f5c360b8b998dfa0e7f507578d79"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-07/part-00000-cbd24197-300a-4220-a2c2-a5cd01c5fe6b-c000.snappy.parquet",
+  "name": "2009-03-07_part-00000-cbd24197-300a-4220-a2c2-a5cd01c5fe6b-c000.snappy.parquet",
+  "size": 59504,
+  "sha256": "258b1087d647c7dad82dd40eb3d5bc2d8c40f7e0343efe12fb79f57fa76d5331"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-08/part-00000-02a85b03-0222-451f-b500-e50dc3e9241a-c000.snappy.parquet",
+  "name": "2009-03-08_part-00000-02a85b03-0222-451f-b500-e50dc3e9241a-c000.snappy.parquet",
+  "size": 78133,
+  "sha256": "5a9bf806e3eb0d936eec6f15c3e1a9c66e63ab0de5e3f1af6514ca207935e6f7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-09/part-00000-4bf61927-bdfe-4093-a15c-af9c3b5857dd-c000.snappy.parquet",
+  "name": "2009-03-09_part-00000-4bf61927-bdfe-4093-a15c-af9c3b5857dd-c000.snappy.parquet",
+  "size": 58994,
+  "sha256": "473962fd0c54a06be3d6bc466ff006bb35de6ad5315ffdca18aa69d9d1c4d8e2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-10/part-00000-d05b6a84-1c90-408d-9784-7c307d769504-c000.snappy.parquet",
+  "name": "2009-03-10_part-00000-d05b6a84-1c90-408d-9784-7c307d769504-c000.snappy.parquet",
+  "size": 58756,
+  "sha256": "88d52adb7d750439b0dfad14b7cf51786e92bfddd0c6db4f0f52cb8ab5bac8e3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-11/part-00000-a8a62788-00a5-424a-9e7e-e683c4afe958-c000.snappy.parquet",
+  "name": "2009-03-11_part-00000-a8a62788-00a5-424a-9e7e-e683c4afe958-c000.snappy.parquet",
+  "size": 62086,
+  "sha256": "5edcd863313e67f97c6f9fa650ac81bb004fec5c43ac563617016469118347d7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-12/part-00000-f814d366-07dd-476f-9c8a-e4909237c67d-c000.snappy.parquet",
+  "name": "2009-03-12_part-00000-f814d366-07dd-476f-9c8a-e4909237c67d-c000.snappy.parquet",
+  "size": 70089,
+  "sha256": "a3cd38e477b62db5c3bd5034d2fe2be487704cfba215799b0ffb3e091dc45687"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-13/part-00000-b4f6629c-c46d-450c-b254-572cd00ee4ce-c000.snappy.parquet",
+  "name": "2009-03-13_part-00000-b4f6629c-c46d-450c-b254-572cd00ee4ce-c000.snappy.parquet",
+  "size": 71382,
+  "sha256": "46d13b6047fb56e8960f35cb1d0293f362a6e3138f8af95f232b120725cbce8d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-14/part-00000-52cffecb-667b-47d8-a6c3-2513a1a657b7-c000.snappy.parquet",
+  "name": "2009-03-14_part-00000-52cffecb-667b-47d8-a6c3-2513a1a657b7-c000.snappy.parquet",
+  "size": 60174,
+  "sha256": "8b442790c4d4167e5bae4a31f01d1196bde97eeea5298d44979d7f5c6a80a357"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-15/part-00000-5a52aa84-77ab-45d8-aeaf-48d089ece228-c000.snappy.parquet",
+  "name": "2009-03-15_part-00000-5a52aa84-77ab-45d8-aeaf-48d089ece228-c000.snappy.parquet",
+  "size": 65641,
+  "sha256": "4dd727a91f8f1173eed14f07b2435c57f11afb5a99701c858eaaa1eea3ab2040"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-16/part-00000-e09c51b3-172e-4e95-ae29-6b14adfba015-c000.snappy.parquet",
+  "name": "2009-03-16_part-00000-e09c51b3-172e-4e95-ae29-6b14adfba015-c000.snappy.parquet",
+  "size": 87136,
+  "sha256": "c6d09a35a8be14bd5a717eff1937bce528bbcd7113b9c4dc943f9eb07f8d02a2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-17/part-00000-052d0fde-5554-46b0-8070-3bbf88d4afe1-c000.snappy.parquet",
+  "name": "2009-03-17_part-00000-052d0fde-5554-46b0-8070-3bbf88d4afe1-c000.snappy.parquet",
+  "size": 61915,
+  "sha256": "62a475bdc4bc42c0184d2e611d4af4bcd3f54cc6ddbf0ea3760d4ed5f503b420"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-18/part-00000-942a19e7-f911-4103-8e46-5b8bac890d5d-c000.snappy.parquet",
+  "name": "2009-03-18_part-00000-942a19e7-f911-4103-8e46-5b8bac890d5d-c000.snappy.parquet",
+  "size": 72402,
+  "sha256": "8ad7281f533be996d8154e09ea60a93ab393d7276d39ecd2cff39bb5568b8073"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-19/part-00000-bd729ddf-be1b-40dd-95e5-cf6f32a6f53c-c000.snappy.parquet",
+  "name": "2009-03-19_part-00000-bd729ddf-be1b-40dd-95e5-cf6f32a6f53c-c000.snappy.parquet",
+  "size": 65621,
+  "sha256": "f63bc714958259fd47b23afef294cd22be4a77f64f939b4d3ff96b8d8055c4e9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-20/part-00000-e581e261-bcad-47f2-8b27-514320643245-c000.snappy.parquet",
+  "name": "2009-03-20_part-00000-e581e261-bcad-47f2-8b27-514320643245-c000.snappy.parquet",
+  "size": 73460,
+  "sha256": "c63c1c555152745f16159ed4ba1fef0d7ff7250a3c853b226f4e94d989550005"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-21/part-00000-1f4f8cdf-d861-448e-a810-f46b646c5c08-c000.snappy.parquet",
+  "name": "2009-03-21_part-00000-1f4f8cdf-d861-448e-a810-f46b646c5c08-c000.snappy.parquet",
+  "size": 31938,
+  "sha256": "d8b94453d5e1fcab118583d09fa690c8b690957ab2371764600b6f68e0f3c62a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-22/part-00000-e0aab73d-4eda-4383-b929-0c4a2f76debf-c000.snappy.parquet",
+  "name": "2009-03-22_part-00000-e0aab73d-4eda-4383-b929-0c4a2f76debf-c000.snappy.parquet",
+  "size": 74020,
+  "sha256": "d26397b688d4a118a5281cca3c8b4698b7aa723919c9ada62ad1b729dba4e4b9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-23/part-00000-505ab7ce-b1ec-4948-9636-295e29ed5b4e-c000.snappy.parquet",
+  "name": "2009-03-23_part-00000-505ab7ce-b1ec-4948-9636-295e29ed5b4e-c000.snappy.parquet",
+  "size": 69469,
+  "sha256": "aa993f511c839edaa24c17b03c3c7652e75c244e38c7bd1430f8fc509d1485da"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-24/part-00000-6f975701-c871-41be-a5ca-2c1deeffb20c-c000.snappy.parquet",
+  "name": "2009-03-24_part-00000-6f975701-c871-41be-a5ca-2c1deeffb20c-c000.snappy.parquet",
+  "size": 57524,
+  "sha256": "47c42609ff3662181d7242009a2e4401b98bb784e876798e1aef788794b4d2b6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-25/part-00000-83f6f08a-125b-4487-b181-47b6107ba9bb-c000.snappy.parquet",
+  "name": "2009-03-25_part-00000-83f6f08a-125b-4487-b181-47b6107ba9bb-c000.snappy.parquet",
+  "size": 62999,
+  "sha256": "a700e03c9d4e816d18164e8eac55a0e1c9c0005b9871fd60703772557d1598e6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-26/part-00000-550d75c5-400d-44e8-92fa-7650b42b73e6-c000.snappy.parquet",
+  "name": "2009-03-26_part-00000-550d75c5-400d-44e8-92fa-7650b42b73e6-c000.snappy.parquet",
+  "size": 78511,
+  "sha256": "14be0aa82e051d065006a1e6bda83455424a5ca4fe720b9dedfe09071cf06e2b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-27/part-00000-221dc42b-122b-4e5c-8d4a-61dd7650985b-c000.snappy.parquet",
+  "name": "2009-03-27_part-00000-221dc42b-122b-4e5c-8d4a-61dd7650985b-c000.snappy.parquet",
+  "size": 57960,
+  "sha256": "1181ec2934d5d92e6fafef91ada16fdc3fd85f4de47f2fc93d23249d91cdbfae"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-28/part-00000-1a921107-e46d-4cd8-87a0-05fd2a4466c1-c000.snappy.parquet",
+  "name": "2009-03-28_part-00000-1a921107-e46d-4cd8-87a0-05fd2a4466c1-c000.snappy.parquet",
+  "size": 77495,
+  "sha256": "1651c504301aa33f7abb15ec1a9d85bf7242372c801deb99e6f4b6c183eedc31"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-29/part-00000-8031dd7e-d7bf-4d39-8527-ec19bc024e23-c000.snappy.parquet",
+  "name": "2009-03-29_part-00000-8031dd7e-d7bf-4d39-8527-ec19bc024e23-c000.snappy.parquet",
+  "size": 62968,
+  "sha256": "9a5328ae03b819e7507d75a24c7b60d8ee90ca22f1e1d7049662f69c7b57f448"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-30/part-00000-d95e0895-2aef-4e5f-8011-c457f96861ed-c000.snappy.parquet",
+  "name": "2009-03-30_part-00000-d95e0895-2aef-4e5f-8011-c457f96861ed-c000.snappy.parquet",
+  "size": 64764,
+  "sha256": "7b26e1f3b80ef2aa9ae12b757d9fa247e388a6d88c56c9ebd01388c9166ff4fb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-03-31/part-00000-b777100c-7e98-4de3-ab95-7f698c4872d3-c000.snappy.parquet",
+  "name": "2009-03-31_part-00000-b777100c-7e98-4de3-ab95-7f698c4872d3-c000.snappy.parquet",
+  "size": 76119,
+  "sha256": "fcb7806bfc0cae903a8726e2468f58c9c8b389bc01b80a0d65f713a5a1e30b51"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-01/part-00000-af609f55-2c6f-4eff-b05a-62a1348a8a7b-c000.snappy.parquet",
+  "name": "2009-04-01_part-00000-af609f55-2c6f-4eff-b05a-62a1348a8a7b-c000.snappy.parquet",
+  "size": 61874,
+  "sha256": "323ab282a2ea9a3377c377a64f0a686e48fc7c52db3ecf7ebd36a5aa2a723d04"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-02/part-00000-f4ac96b7-7f22-4563-89e2-7ba33dd5699d-c000.snappy.parquet",
+  "name": "2009-04-02_part-00000-f4ac96b7-7f22-4563-89e2-7ba33dd5699d-c000.snappy.parquet",
+  "size": 62496,
+  "sha256": "a6834318ef64fb445bd54750961851304e50c5b18c12368c48deca7fe1896e5f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-03/part-00000-ec3afeaf-fea9-4eeb-96dc-eac6f76142e5-c000.snappy.parquet",
+  "name": "2009-04-03_part-00000-ec3afeaf-fea9-4eeb-96dc-eac6f76142e5-c000.snappy.parquet",
+  "size": 62932,
+  "sha256": "86174d6bbc67b7ef1c7ea3ee78dd0c656d135a029e8ff09b7ed90de241ca395d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-04/part-00000-cca325fc-4a01-4eba-ad3a-24c3330c87eb-c000.snappy.parquet",
+  "name": "2009-04-04_part-00000-cca325fc-4a01-4eba-ad3a-24c3330c87eb-c000.snappy.parquet",
+  "size": 61526,
+  "sha256": "e655e1b5b6ece0d741717620bbd786157451cbfe6644ceabeb7fad355ae78c67"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-05/part-00000-142092d5-f079-45e2-ab01-75e2978aee16-c000.snappy.parquet",
+  "name": "2009-04-05_part-00000-142092d5-f079-45e2-ab01-75e2978aee16-c000.snappy.parquet",
+  "size": 81243,
+  "sha256": "141b1c252757192d1da11af53a46e85ee7dfbc2a93e0e0139090fee0d526cc52"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-06/part-00000-0771ce3b-54db-405c-824b-2b95ec3d7637-c000.snappy.parquet",
+  "name": "2009-04-06_part-00000-0771ce3b-54db-405c-824b-2b95ec3d7637-c000.snappy.parquet",
+  "size": 59667,
+  "sha256": "fa66d1ae8f17dbac54d0589e745fc35007e39a7b054a4489f838fbfa5b393e53"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-07/part-00000-d4a208a6-5c99-4e9f-bd84-aeb49f0297b7-c000.snappy.parquet",
+  "name": "2009-04-07_part-00000-d4a208a6-5c99-4e9f-bd84-aeb49f0297b7-c000.snappy.parquet",
+  "size": 55115,
+  "sha256": "6e58996ae507e10fb888f19eaef29179e8280778f148917ac7b5e4e133dc11d1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-08/part-00000-b3e48f1b-5d1f-48a4-b99b-826a59fe7a3f-c000.snappy.parquet",
+  "name": "2009-04-08_part-00000-b3e48f1b-5d1f-48a4-b99b-826a59fe7a3f-c000.snappy.parquet",
+  "size": 57793,
+  "sha256": "200a0df9c8091283ba5cda17d56d96aa4a447ff49c634879fc2a3efb68fd5f19"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-09/part-00000-9a1fd884-abd5-49ec-a27a-88f98809ca5b-c000.snappy.parquet",
+  "name": "2009-04-09_part-00000-9a1fd884-abd5-49ec-a27a-88f98809ca5b-c000.snappy.parquet",
+  "size": 55035,
+  "sha256": "f7bebc32f83ce461b5f2ed79df23ff745e26323934d2f16cf08fd38ce2dc2a6d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-10/part-00000-cb019f72-ce13-4901-a5f7-d68b7f804591-c000.snappy.parquet",
+  "name": "2009-04-10_part-00000-cb019f72-ce13-4901-a5f7-d68b7f804591-c000.snappy.parquet",
+  "size": 59236,
+  "sha256": "e3f49db44228d7971487ed7f689611fbd531a33db83b5552473f67216b882706"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-11/part-00000-dcb198b5-c062-4cac-a7cd-74964921f16a-c000.snappy.parquet",
+  "name": "2009-04-11_part-00000-dcb198b5-c062-4cac-a7cd-74964921f16a-c000.snappy.parquet",
+  "size": 72625,
+  "sha256": "43b009e08c8ec29aaf87db4ce169ee3304dc951efb999b27ffb2a31687386509"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-12/part-00000-06983ab4-8fc8-4387-826d-290172d6ea99-c000.snappy.parquet",
+  "name": "2009-04-12_part-00000-06983ab4-8fc8-4387-826d-290172d6ea99-c000.snappy.parquet",
+  "size": 72739,
+  "sha256": "8b0708e3185f0f546e74d36e00eb6e2640f69087282b5f7680b93244779af283"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-13/part-00000-4258a486-32e4-4639-a872-65fdc8d21604-c000.snappy.parquet",
+  "name": "2009-04-13_part-00000-4258a486-32e4-4639-a872-65fdc8d21604-c000.snappy.parquet",
+  "size": 69738,
+  "sha256": "0389c3eb8cb759f434d4d9ffd068f0163ed298abdf80a31e2e2609215ab32c9f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-14/part-00000-02ab249c-83fb-4637-b44e-aad826342687-c000.snappy.parquet",
+  "name": "2009-04-14_part-00000-02ab249c-83fb-4637-b44e-aad826342687-c000.snappy.parquet",
+  "size": 66666,
+  "sha256": "2f8a224a7b6d86076c29d6cdab49b4bc6ab16d183e0b9cca87c27137cffb3484"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-15/part-00000-4482f80f-7848-4642-af59-b6003d47d80f-c000.snappy.parquet",
+  "name": "2009-04-15_part-00000-4482f80f-7848-4642-af59-b6003d47d80f-c000.snappy.parquet",
+  "size": 61572,
+  "sha256": "489dd8cfe01f41268b6dc72fc7dd125572769b5c3d18310c322cfba8ee54ee0d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-16/part-00000-87c246ea-dd9b-41eb-8943-23ce6dee57d9-c000.snappy.parquet",
+  "name": "2009-04-16_part-00000-87c246ea-dd9b-41eb-8943-23ce6dee57d9-c000.snappy.parquet",
+  "size": 66163,
+  "sha256": "04370c5c83ac71d5100b5cbe7a76549e2125845d2d1cb192a2a226c4dc22a3ab"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-17/part-00000-6c644923-c3e8-4769-bbfb-e769a64098f0-c000.snappy.parquet",
+  "name": "2009-04-17_part-00000-6c644923-c3e8-4769-bbfb-e769a64098f0-c000.snappy.parquet",
+  "size": 61099,
+  "sha256": "660cd4b0fac65439e6db5abf6dcc2a5a537ddc63e4d09ec66c1cad1571b62fda"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-18/part-00000-7551301c-47f0-4378-9233-737a9e4d42ae-c000.snappy.parquet",
+  "name": "2009-04-18_part-00000-7551301c-47f0-4378-9233-737a9e4d42ae-c000.snappy.parquet",
+  "size": 77182,
+  "sha256": "f57241e3c1502f4ca9c629e1fff38fb525ce4b9e2f70547f9ecb9836a8ddc992"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-19/part-00000-3e77b0df-d533-4f41-825f-1a9f55412aac-c000.snappy.parquet",
+  "name": "2009-04-19_part-00000-3e77b0df-d533-4f41-825f-1a9f55412aac-c000.snappy.parquet",
+  "size": 72192,
+  "sha256": "ac94be83f6c09ca70938c8214812af04fe9de2e4042eedb4390f1c1304486ede"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-20/part-00000-dcdffc78-e071-4867-8354-e728f9849468-c000.snappy.parquet",
+  "name": "2009-04-20_part-00000-dcdffc78-e071-4867-8354-e728f9849468-c000.snappy.parquet",
+  "size": 108861,
+  "sha256": "fcdd3f8279003c72dee7747f1b8e06d1afe88b3247ee14ff11cb9f90e1a63d14"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-21/part-00000-f6fa3713-ba5d-4bc5-bb28-3f08df098dfa-c000.snappy.parquet",
+  "name": "2009-04-21_part-00000-f6fa3713-ba5d-4bc5-bb28-3f08df098dfa-c000.snappy.parquet",
+  "size": 73066,
+  "sha256": "31048f2c96ca1c9d8d630fab990188baf23d3b64d7b70d5d081f153b5bf417d4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-22/part-00000-0fc100a9-62d4-4368-b566-4d715722c0b8-c000.snappy.parquet",
+  "name": "2009-04-22_part-00000-0fc100a9-62d4-4368-b566-4d715722c0b8-c000.snappy.parquet",
+  "size": 65303,
+  "sha256": "dc0ebacd66d26ff9afefbd01e7559a4afb4fb37fcd5d613f562c0b8371006d02"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-23/part-00000-c627cf46-13ca-4bc8-b604-e55b98e0bcde-c000.snappy.parquet",
+  "name": "2009-04-23_part-00000-c627cf46-13ca-4bc8-b604-e55b98e0bcde-c000.snappy.parquet",
+  "size": 43670,
+  "sha256": "8e22e88af028e88bfe7c5c847d2e8525257e1c090ed8d403e58768a19088cbeb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-24/part-00000-d7780917-42fb-4861-90fd-430d629d78f5-c000.snappy.parquet",
+  "name": "2009-04-24_part-00000-d7780917-42fb-4861-90fd-430d629d78f5-c000.snappy.parquet",
+  "size": 62403,
+  "sha256": "8c6e9025d6f02a58ec657678c2f16815b006556c008bff5b585a16f17b06303a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-25/part-00000-ac2511fe-915d-40c5-8f9d-ba2df1266026-c000.snappy.parquet",
+  "name": "2009-04-25_part-00000-ac2511fe-915d-40c5-8f9d-ba2df1266026-c000.snappy.parquet",
+  "size": 63810,
+  "sha256": "6a97c0011f6360e9a349a4a4ff34455f224ee78adc15e1c4e5b6d81c77bedc2f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-26/part-00000-99498d45-22e5-425e-9019-eee26262a39c-c000.snappy.parquet",
+  "name": "2009-04-26_part-00000-99498d45-22e5-425e-9019-eee26262a39c-c000.snappy.parquet",
+  "size": 72283,
+  "sha256": "dfe2bfd67ade82846a5877c563a9114a4f650881ea11f8d1c47837c0c4ad3426"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-27/part-00000-27eaa967-33d7-4919-b0e4-578e06b2e0a0-c000.snappy.parquet",
+  "name": "2009-04-27_part-00000-27eaa967-33d7-4919-b0e4-578e06b2e0a0-c000.snappy.parquet",
+  "size": 57354,
+  "sha256": "3357d9e25749275a68167cb524d0b0d7406f7dc992279b0e4ba919f7e92e53de"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-28/part-00000-93c47921-a959-47c2-8492-653f55a44df2-c000.snappy.parquet",
+  "name": "2009-04-28_part-00000-93c47921-a959-47c2-8492-653f55a44df2-c000.snappy.parquet",
+  "size": 63236,
+  "sha256": "ee3b4ce48db2bc472d8d21bd0b1f4a42b65e6ff12d529a0b8a3e73d343212e62"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-29/part-00000-745f8bde-ccab-4972-b861-b58e18527548-c000.snappy.parquet",
+  "name": "2009-04-29_part-00000-745f8bde-ccab-4972-b861-b58e18527548-c000.snappy.parquet",
+  "size": 80849,
+  "sha256": "a02f0eaf385f97966a01fa7d1886ef71c55b4b048227bd3a4fbe787f9b715298"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-04-30/part-00000-66693285-3dff-410e-8850-b6e1d21bb7d1-c000.snappy.parquet",
+  "name": "2009-04-30_part-00000-66693285-3dff-410e-8850-b6e1d21bb7d1-c000.snappy.parquet",
+  "size": 69943,
+  "sha256": "819ea036d49c62d87ee05f155d4bc0ab2100e78feb3310e5f786d362cf507078"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-01/part-00000-7174ae66-111a-454e-8b8f-73b88d6d8501-c000.snappy.parquet",
+  "name": "2009-05-01_part-00000-7174ae66-111a-454e-8b8f-73b88d6d8501-c000.snappy.parquet",
+  "size": 65193,
+  "sha256": "c5a0de341803480003f8d5f6db2357d743743837476f02a696b258f36f14493b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-02/part-00000-3dc8cf1f-a095-4939-9a15-1bfbbe055ed2-c000.snappy.parquet",
+  "name": "2009-05-02_part-00000-3dc8cf1f-a095-4939-9a15-1bfbbe055ed2-c000.snappy.parquet",
+  "size": 79318,
+  "sha256": "91b51c3bea8fb4b99dc4d7db0a4ba77bede26710a740359a3a845a0c9079ca3d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-03/part-00000-c9ff06da-0be0-4e7b-a850-8537d374ba77-c000.snappy.parquet",
+  "name": "2009-05-03_part-00000-c9ff06da-0be0-4e7b-a850-8537d374ba77-c000.snappy.parquet",
+  "size": 67324,
+  "sha256": "81b04a2c5b486eb97f9e49dd6cd895b08f93ab663260da6d231e7340d7780f76"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-04/part-00000-a8b53d9d-7bca-42eb-8183-4715bd8e3681-c000.snappy.parquet",
+  "name": "2009-05-04_part-00000-a8b53d9d-7bca-42eb-8183-4715bd8e3681-c000.snappy.parquet",
+  "size": 84331,
+  "sha256": "7270339c5f6726d1cebe1789b77ccac2cb14d3d5f054a6a5cd28c2d3acab07f6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-05/part-00000-e20e4312-1267-4728-a9f1-c1d585b3259d-c000.snappy.parquet",
+  "name": "2009-05-05_part-00000-e20e4312-1267-4728-a9f1-c1d585b3259d-c000.snappy.parquet",
+  "size": 80511,
+  "sha256": "6d1269950a8929bc210b452c8750dc7f5bde566e10b9fa4804159aec3907b4ce"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-06/part-00000-59405628-124c-4e48-bc39-fc17a6a2b6d8-c000.snappy.parquet",
+  "name": "2009-05-06_part-00000-59405628-124c-4e48-bc39-fc17a6a2b6d8-c000.snappy.parquet",
+  "size": 71337,
+  "sha256": "4b26a4146d0dd1445d9fb5a61026ef589ae765eaf2ff8f6c9959224459ac1ccd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-07/part-00000-0086b072-da05-4c4e-a691-84192f6d238c-c000.snappy.parquet",
+  "name": "2009-05-07_part-00000-0086b072-da05-4c4e-a691-84192f6d238c-c000.snappy.parquet",
+  "size": 65178,
+  "sha256": "8af450ac2c5159c1af6e8096240a7cbe5ceae60e339020ce8c7ac202e31c5635"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-08/part-00000-e570b2fc-8260-48ed-893d-96fc13d78910-c000.snappy.parquet",
+  "name": "2009-05-08_part-00000-e570b2fc-8260-48ed-893d-96fc13d78910-c000.snappy.parquet",
+  "size": 58695,
+  "sha256": "5cae3cee85fbc48239a476cba44dfbc797a85fefe193753086c0a70b122ed361"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-09/part-00000-c026c77e-cb63-450a-8b31-a23bedb74f23-c000.snappy.parquet",
+  "name": "2009-05-09_part-00000-c026c77e-cb63-450a-8b31-a23bedb74f23-c000.snappy.parquet",
+  "size": 45176,
+  "sha256": "6392c9e76d4a9e4a532dad08948d9ec78d54f9eced00d1c35f69d937adfad1ab"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-10/part-00000-bcea9c5e-254a-43d5-9231-b49455f888e9-c000.snappy.parquet",
+  "name": "2009-05-10_part-00000-bcea9c5e-254a-43d5-9231-b49455f888e9-c000.snappy.parquet",
+  "size": 48421,
+  "sha256": "db7edfd00da89811b858a19a36352170cc759abc71ddf56574b36764573a210c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-11/part-00000-792c922b-7aad-4902-b812-49f1ead7d38c-c000.snappy.parquet",
+  "name": "2009-05-11_part-00000-792c922b-7aad-4902-b812-49f1ead7d38c-c000.snappy.parquet",
+  "size": 71308,
+  "sha256": "8c72f3893c445f8f4cd40783a962768be8bc26ebf93af589d55a23414fd771ab"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-12/part-00000-2cdcdfd4-fc78-4c39-9551-2d30e54b88a2-c000.snappy.parquet",
+  "name": "2009-05-12_part-00000-2cdcdfd4-fc78-4c39-9551-2d30e54b88a2-c000.snappy.parquet",
+  "size": 69572,
+  "sha256": "cb95ff6da431d920ee4dfc07f7e6fcea7e7317bed0fa8195610c849a9b63ccf4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-13/part-00000-aefbbe5d-61ec-4dab-85ef-33a2a143ea45-c000.snappy.parquet",
+  "name": "2009-05-13_part-00000-aefbbe5d-61ec-4dab-85ef-33a2a143ea45-c000.snappy.parquet",
+  "size": 70575,
+  "sha256": "eb18013184f8b890fac72a0d9d8888001cbc476d075f22ec7418f69d33b76338"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-14/part-00000-20cb90d1-6375-4f9a-b25f-8d93f4ad388f-c000.snappy.parquet",
+  "name": "2009-05-14_part-00000-20cb90d1-6375-4f9a-b25f-8d93f4ad388f-c000.snappy.parquet",
+  "size": 81550,
+  "sha256": "371b8aa4bb8519d1db41f365eb270ceccc72f7d8729f5a22d0a6e3fe069fc2e8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-15/part-00000-a9e165ed-92e4-4f34-814d-7a7a4102f408-c000.snappy.parquet",
+  "name": "2009-05-15_part-00000-a9e165ed-92e4-4f34-814d-7a7a4102f408-c000.snappy.parquet",
+  "size": 80919,
+  "sha256": "4ded22a65e5d7787fae114fac46b9e2b770247a511c78c169077984f2df4c97e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-16/part-00000-585112b2-05c5-4f27-8653-0ffbdcf33293-c000.snappy.parquet",
+  "name": "2009-05-16_part-00000-585112b2-05c5-4f27-8653-0ffbdcf33293-c000.snappy.parquet",
+  "size": 64323,
+  "sha256": "284eac6026da5e4bc844f3489532d35adb996caf319e0cbebdfd9b1a8a18c2a3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-17/part-00000-ab4fc3ff-c42e-4e8b-ba00-aa2d8d58127a-c000.snappy.parquet",
+  "name": "2009-05-17_part-00000-ab4fc3ff-c42e-4e8b-ba00-aa2d8d58127a-c000.snappy.parquet",
+  "size": 67763,
+  "sha256": "ea54e445156e6017b6d505c53725c97f54579f5e25256a56f89473c5a566bd10"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-18/part-00000-bc427d6c-21c5-4951-b3f0-9e2e76658d2d-c000.snappy.parquet",
+  "name": "2009-05-18_part-00000-bc427d6c-21c5-4951-b3f0-9e2e76658d2d-c000.snappy.parquet",
+  "size": 63920,
+  "sha256": "defb8a38911f2ce28ce3ab0931f47d97deb4631a685b431a7e553977b061b96e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-19/part-00000-21058a44-d03c-495f-813b-b71e5a2b2687-c000.snappy.parquet",
+  "name": "2009-05-19_part-00000-21058a44-d03c-495f-813b-b71e5a2b2687-c000.snappy.parquet",
+  "size": 48836,
+  "sha256": "ac4b57eb7454c5866928e1d4d366c053af8fde61194427c2509d21208e825933"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-20/part-00000-25300012-c469-479f-bd08-cefab8fdc23d-c000.snappy.parquet",
+  "name": "2009-05-20_part-00000-25300012-c469-479f-bd08-cefab8fdc23d-c000.snappy.parquet",
+  "size": 64767,
+  "sha256": "ac5623d8ad777041d41d895ac3071a40f5dee559af1494feddea20479bfacf92"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-21/part-00000-7ad87fb8-98df-4bca-a5ab-f8ee37268359-c000.snappy.parquet",
+  "name": "2009-05-21_part-00000-7ad87fb8-98df-4bca-a5ab-f8ee37268359-c000.snappy.parquet",
+  "size": 47028,
+  "sha256": "e8cdaf71e6fb48cc9318c85af4aaa844dc57fb068e8321c3c7a6e110afa547be"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-22/part-00000-7eec844d-7900-4088-8a20-6912f84ef1c2-c000.snappy.parquet",
+  "name": "2009-05-22_part-00000-7eec844d-7900-4088-8a20-6912f84ef1c2-c000.snappy.parquet",
+  "size": 36973,
+  "sha256": "5f0eea8e2a3d12445ee43450e404f69ba3fd184b859a29b1c97df6b02de730b5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-23/part-00000-17ec9e2c-2296-4fd6-8da9-824e68d35e33-c000.snappy.parquet",
+  "name": "2009-05-23_part-00000-17ec9e2c-2296-4fd6-8da9-824e68d35e33-c000.snappy.parquet",
+  "size": 23308,
+  "sha256": "a1d220c507eee64b96743aee781c13bc2a9bb9f0be85d9f2c282093ce6d6cf44"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-24/part-00000-e218515a-f797-437e-9177-043f690f1c52-c000.snappy.parquet",
+  "name": "2009-05-24_part-00000-e218515a-f797-437e-9177-043f690f1c52-c000.snappy.parquet",
+  "size": 55375,
+  "sha256": "b2af3c24cff75e9770e82a2164436890ec8df02c55df9a7684cc7bf7d622a62a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-25/part-00000-12177d56-12f3-4c96-937c-f42fbb638a4a-c000.snappy.parquet",
+  "name": "2009-05-25_part-00000-12177d56-12f3-4c96-937c-f42fbb638a4a-c000.snappy.parquet",
+  "size": 59438,
+  "sha256": "19efce01e417fc1d8e12bc81331d371a649aa93327ab64b89f1769ce44824e30"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-26/part-00000-f844dcf7-faba-4a44-9fcd-a1c8f27c7461-c000.snappy.parquet",
+  "name": "2009-05-26_part-00000-f844dcf7-faba-4a44-9fcd-a1c8f27c7461-c000.snappy.parquet",
+  "size": 66685,
+  "sha256": "2060c0d0fe853703b42c1d1ecfdc1b18fb0a431e32bfe6cb830888bd2e4b0253"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-27/part-00000-98cc2287-0698-4653-98e1-1539047b809e-c000.snappy.parquet",
+  "name": "2009-05-27_part-00000-98cc2287-0698-4653-98e1-1539047b809e-c000.snappy.parquet",
+  "size": 64407,
+  "sha256": "f3fc01662fd291c35684e5622c7a52db135ce6e6746e8ecc67414152f88ef2d9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-28/part-00000-eb78a34b-6cd4-4986-a6de-46b83bf28d2f-c000.snappy.parquet",
+  "name": "2009-05-28_part-00000-eb78a34b-6cd4-4986-a6de-46b83bf28d2f-c000.snappy.parquet",
+  "size": 52996,
+  "sha256": "1ef6eec852a908241c0b45fe7eaa1de4be255f494e08a4bae02c6aed1db7ca66"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-29/part-00000-1527bf36-9923-4f2a-8b2f-6677b581067a-c000.snappy.parquet",
+  "name": "2009-05-29_part-00000-1527bf36-9923-4f2a-8b2f-6677b581067a-c000.snappy.parquet",
+  "size": 84160,
+  "sha256": "906f325ae46c926964497b9723a5501a979cdde73a7935ba8e65024c84ac98f5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-30/part-00000-c9aaa66f-787f-4dc2-b03c-94d53ad9071a-c000.snappy.parquet",
+  "name": "2009-05-30_part-00000-c9aaa66f-787f-4dc2-b03c-94d53ad9071a-c000.snappy.parquet",
+  "size": 59580,
+  "sha256": "843972a937074216f5dfba6113445ab33cb727a9b65185ab3d8dff804fc2311e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-05-31/part-00000-b1a8bf46-3920-4fe3-8743-13efa0f81fd6-c000.snappy.parquet",
+  "name": "2009-05-31_part-00000-b1a8bf46-3920-4fe3-8743-13efa0f81fd6-c000.snappy.parquet",
+  "size": 53348,
+  "sha256": "27949e35a470adfad60854056784bb50e1187b12ddc7c425491e8a662860c468"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-01/part-00000-5f23ea48-0451-481e-855d-f2c023a0990f-c000.snappy.parquet",
+  "name": "2009-06-01_part-00000-5f23ea48-0451-481e-855d-f2c023a0990f-c000.snappy.parquet",
+  "size": 49038,
+  "sha256": "a358648819f28ff34dda0fe6c2901871f39e836a565bd4c713581adc062623b3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-02/part-00000-eef83cf6-792f-4f9d-97df-a152b2852b57-c000.snappy.parquet",
+  "name": "2009-06-02_part-00000-eef83cf6-792f-4f9d-97df-a152b2852b57-c000.snappy.parquet",
+  "size": 60672,
+  "sha256": "ab68118b3445ba5ea567e68d14bddd92c7cb80a5a0088e899142af4486b34d57"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-03/part-00000-9bf95d79-a869-4eef-bab9-ae63d0298497-c000.snappy.parquet",
+  "name": "2009-06-03_part-00000-9bf95d79-a869-4eef-bab9-ae63d0298497-c000.snappy.parquet",
+  "size": 41821,
+  "sha256": "80444204a670528ccecf91f0d548def0e5afa95713cd1878bc057f9c5b99a9cd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-04/part-00000-95951465-833d-44e7-8807-27981eb97c1b-c000.snappy.parquet",
+  "name": "2009-06-04_part-00000-95951465-833d-44e7-8807-27981eb97c1b-c000.snappy.parquet",
+  "size": 39624,
+  "sha256": "522de2fe902be825dc8898c254ce47b52f9350929aa55daaec02c598c2ceb496"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-05/part-00000-e892af09-fe9b-48e9-8d8c-9d1fde058fcd-c000.snappy.parquet",
+  "name": "2009-06-05_part-00000-e892af09-fe9b-48e9-8d8c-9d1fde058fcd-c000.snappy.parquet",
+  "size": 22385,
+  "sha256": "1b3d12385012b01ab39d18a5f2181ad7f16ed81051e6ece88f482a212985b141"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-06/part-00000-a6e69728-fee3-470d-b876-e9a2de33d28c-c000.snappy.parquet",
+  "name": "2009-06-06_part-00000-a6e69728-fee3-470d-b876-e9a2de33d28c-c000.snappy.parquet",
+  "size": 21398,
+  "sha256": "c4c70e5f7c4ff88b0cbd7d540c55178c500204d9faa6b03b204a22f4b2d8ce6b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-07/part-00000-6e72a24b-657f-4271-a056-38fe13054d31-c000.snappy.parquet",
+  "name": "2009-06-07_part-00000-6e72a24b-657f-4271-a056-38fe13054d31-c000.snappy.parquet",
+  "size": 15639,
+  "sha256": "31a36cb8affeebd6b771f4670af44f64e7789c996fdb2d986c4ca1ead51b2bfa"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-08/part-00000-ee35654c-4b07-4d1b-81fc-67e012fb34bd-c000.snappy.parquet",
+  "name": "2009-06-08_part-00000-ee35654c-4b07-4d1b-81fc-67e012fb34bd-c000.snappy.parquet",
+  "size": 46930,
+  "sha256": "33ce6f17df18ee87bcb2873ebadf0736a88ef3f038124daf4ba5e587f5141c9b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-09/part-00000-e7ed1a8b-bdee-4b9d-a288-a7bd9e1e1675-c000.snappy.parquet",
+  "name": "2009-06-09_part-00000-e7ed1a8b-bdee-4b9d-a288-a7bd9e1e1675-c000.snappy.parquet",
+  "size": 51213,
+  "sha256": "fbda62b9183609050e9dad01d7be967ab07fe5e395fb10adeba6d301ae13db1a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-10/part-00000-1b265199-f431-4d79-a344-196309880fc4-c000.snappy.parquet",
+  "name": "2009-06-10_part-00000-1b265199-f431-4d79-a344-196309880fc4-c000.snappy.parquet",
+  "size": 47078,
+  "sha256": "3025ba55e5481a9d1e80cd3705dad00b458483fe37e93f588f823769d9362689"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-11/part-00000-459da506-2f58-4b3e-844d-6362a3a77e3c-c000.snappy.parquet",
+  "name": "2009-06-11_part-00000-459da506-2f58-4b3e-844d-6362a3a77e3c-c000.snappy.parquet",
+  "size": 50252,
+  "sha256": "0f52fb4e5812e60a6bba03eff4256c3a6530008b381283144aae76453d64a465"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-12/part-00000-4302924d-7a00-4fb0-8c7d-c6beeebed761-c000.snappy.parquet",
+  "name": "2009-06-12_part-00000-4302924d-7a00-4fb0-8c7d-c6beeebed761-c000.snappy.parquet",
+  "size": 48882,
+  "sha256": "8515b1d249f323a4c2807820314b43a706331d57e804aadc1be5a0609c9173b9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-13/part-00000-cf88a516-2177-4081-9f6d-651e3c52501b-c000.snappy.parquet",
+  "name": "2009-06-13_part-00000-cf88a516-2177-4081-9f6d-651e3c52501b-c000.snappy.parquet",
+  "size": 45163,
+  "sha256": "07eabe414c7c3a86580c2e27d289662ff084852ee706d6625b6bee37156154bc"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-14/part-00000-d0660045-93a8-451a-98e5-d6f19ebbc916-c000.snappy.parquet",
+  "name": "2009-06-14_part-00000-d0660045-93a8-451a-98e5-d6f19ebbc916-c000.snappy.parquet",
+  "size": 42381,
+  "sha256": "1ee1a1d84e37e771bea62ba788164736ee4bec60af7a0fd990838242ba676474"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-15/part-00000-78a03881-dfda-4a63-a933-4a7abc334dd6-c000.snappy.parquet",
+  "name": "2009-06-15_part-00000-78a03881-dfda-4a63-a933-4a7abc334dd6-c000.snappy.parquet",
+  "size": 47935,
+  "sha256": "0e6bce1073ab352cb3e62782deca3296b7f6214b5f66aa700855274bf007d266"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-16/part-00000-b6397f21-e440-417b-b55f-820be7863cbc-c000.snappy.parquet",
+  "name": "2009-06-16_part-00000-b6397f21-e440-417b-b55f-820be7863cbc-c000.snappy.parquet",
+  "size": 41847,
+  "sha256": "eb35922d74949ef15fdb0e041ba397fae11d16b68d486d160fa6ab8f03834943"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-17/part-00000-afd13b71-24a7-4cb6-b25e-692d14bcdd66-c000.snappy.parquet",
+  "name": "2009-06-17_part-00000-afd13b71-24a7-4cb6-b25e-692d14bcdd66-c000.snappy.parquet",
+  "size": 45591,
+  "sha256": "47d88045a28e5bd04f60fe5de0b78fa2006c5cf6593b065ac066a86722576d35"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-18/part-00000-3ba402d1-96c3-40a2-aa51-3fb4e78f33ca-c000.snappy.parquet",
+  "name": "2009-06-18_part-00000-3ba402d1-96c3-40a2-aa51-3fb4e78f33ca-c000.snappy.parquet",
+  "size": 46004,
+  "sha256": "32ca122f62a96a2384f5c9c503db83cf5cfcc5905c0b09c5f1a8e696cfcc3d2e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-19/part-00000-31e9b43b-0be0-4136-aa22-9beb70d63c09-c000.snappy.parquet",
+  "name": "2009-06-19_part-00000-31e9b43b-0be0-4136-aa22-9beb70d63c09-c000.snappy.parquet",
+  "size": 49220,
+  "sha256": "fd0785591fd4ecc6aa161f53a3ced8baab54e326e5177606e73e7df010a9be51"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-20/part-00000-fadbf78b-fdc0-4083-a2fe-552ee4b14a97-c000.snappy.parquet",
+  "name": "2009-06-20_part-00000-fadbf78b-fdc0-4083-a2fe-552ee4b14a97-c000.snappy.parquet",
+  "size": 45082,
+  "sha256": "800fa4e05bc139e4764979be58b05d4856ae144479a9b1371f31093cec2db77e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-21/part-00000-8da78f7c-8c7e-45a9-bc69-6614c280b9ca-c000.snappy.parquet",
+  "name": "2009-06-21_part-00000-8da78f7c-8c7e-45a9-bc69-6614c280b9ca-c000.snappy.parquet",
+  "size": 46589,
+  "sha256": "a843236a35e1d28d90d7a7353db67fd02be03b0715d7e2deb32c8dbbe610a873"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-22/part-00000-81957826-a995-43ff-a3c5-8b6bfe7e780c-c000.snappy.parquet",
+  "name": "2009-06-22_part-00000-81957826-a995-43ff-a3c5-8b6bfe7e780c-c000.snappy.parquet",
+  "size": 70052,
+  "sha256": "39422d5112a0cf4df048eeb57ae245976389e1d9146dfcae91e6009009fc1696"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-23/part-00000-ca13338f-35aa-4b5e-934a-3fe62d16d1ce-c000.snappy.parquet",
+  "name": "2009-06-23_part-00000-ca13338f-35aa-4b5e-934a-3fe62d16d1ce-c000.snappy.parquet",
+  "size": 44238,
+  "sha256": "fb735bd9be710fd67bc631e9493d948be0fbdba473b05dc3f73e3c95bdfc814a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-24/part-00000-1446bdb5-2407-48e1-9c29-23334012af4b-c000.snappy.parquet",
+  "name": "2009-06-24_part-00000-1446bdb5-2407-48e1-9c29-23334012af4b-c000.snappy.parquet",
+  "size": 60305,
+  "sha256": "db7dc1c916cfd0dcb236a422c934e8e9f4db93a5321a43624f3ba493dd08bab2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-25/part-00000-a7a23e8d-f6ca-4ea0-9c9a-65e98fa58e1d-c000.snappy.parquet",
+  "name": "2009-06-25_part-00000-a7a23e8d-f6ca-4ea0-9c9a-65e98fa58e1d-c000.snappy.parquet",
+  "size": 52887,
+  "sha256": "85e4f7c42289b31042b0ca318c73ecc5288ebc2a9b5360488efaa34f16746b62"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-26/part-00000-efbb132c-9ef3-49e1-868a-cdbf2bb0e80d-c000.snappy.parquet",
+  "name": "2009-06-26_part-00000-efbb132c-9ef3-49e1-868a-cdbf2bb0e80d-c000.snappy.parquet",
+  "size": 50693,
+  "sha256": "6397ea72c50dd8a4b5f9d08fd005ccf258cd219ba54b27ef9435b16058f9059d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-27/part-00000-b4be4ac8-55a8-4518-a0fe-41992a3b6748-c000.snappy.parquet",
+  "name": "2009-06-27_part-00000-b4be4ac8-55a8-4518-a0fe-41992a3b6748-c000.snappy.parquet",
+  "size": 47892,
+  "sha256": "1781d937262d8a50d0556c85bfae981067cf4951be6161e7b45bd214314fdc6b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-28/part-00000-80dbc73b-8810-4906-83bd-dfcb8c3f4ad3-c000.snappy.parquet",
+  "name": "2009-06-28_part-00000-80dbc73b-8810-4906-83bd-dfcb8c3f4ad3-c000.snappy.parquet",
+  "size": 37422,
+  "sha256": "9dfaea1a18fcfe6f5cf50391982ee1b5012448c32c47845afd116167432f8377"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-29/part-00000-6bcd00ef-91d3-4631-af9b-c03648e5b050-c000.snappy.parquet",
+  "name": "2009-06-29_part-00000-6bcd00ef-91d3-4631-af9b-c03648e5b050-c000.snappy.parquet",
+  "size": 54454,
+  "sha256": "22273c824ff74bb018f60072d4f730eeac3a3e65c90b02f82dd431ccabae1a02"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-06-30/part-00000-1926aadf-4d49-4438-a675-1efd522b90eb-c000.snappy.parquet",
+  "name": "2009-06-30_part-00000-1926aadf-4d49-4438-a675-1efd522b90eb-c000.snappy.parquet",
+  "size": 56108,
+  "sha256": "ff008d5062059e5b8e97c689763dfb8725fbc6ad548b28af439c43ae9b95bd17"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-01/part-00000-cec07fce-0a20-457f-866c-503126774d5f-c000.snappy.parquet",
+  "name": "2009-07-01_part-00000-cec07fce-0a20-457f-866c-503126774d5f-c000.snappy.parquet",
+  "size": 49268,
+  "sha256": "53cc766f46184578dff089d0e9f912d7f28ca22fdc90933bb4d73c0316e3cae7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-02/part-00000-5f74ec6e-1c11-44c4-be60-4e48c3980b0f-c000.snappy.parquet",
+  "name": "2009-07-02_part-00000-5f74ec6e-1c11-44c4-be60-4e48c3980b0f-c000.snappy.parquet",
+  "size": 54679,
+  "sha256": "0a49276bbd3988b148a288cb90338be065fe402983609fbe735d1270334c1ef5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-03/part-00000-a1c4afea-72ac-4673-835a-e54bb467b713-c000.snappy.parquet",
+  "name": "2009-07-03_part-00000-a1c4afea-72ac-4673-835a-e54bb467b713-c000.snappy.parquet",
+  "size": 46898,
+  "sha256": "4324dd5e9f295bb83194f3deae9bafd555a49add78d4766f50d6e645ce9e697b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-04/part-00000-f834a5a4-15a3-4707-a14c-a4e3f57cc89f-c000.snappy.parquet",
+  "name": "2009-07-04_part-00000-f834a5a4-15a3-4707-a14c-a4e3f57cc89f-c000.snappy.parquet",
+  "size": 50340,
+  "sha256": "523e9a2b389d6db76973567be226229f92c33a0382076ab2e4727e415dfdc1af"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-05/part-00000-8ddb60f4-8200-4152-8a99-c1dc256415bf-c000.snappy.parquet",
+  "name": "2009-07-05_part-00000-8ddb60f4-8200-4152-8a99-c1dc256415bf-c000.snappy.parquet",
+  "size": 45600,
+  "sha256": "c24c56f283eb407dcb318778af14b19d6072e315707efbf0c868106c5325d799"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-06/part-00000-57814808-b12a-469b-8890-8b2790f6e992-c000.snappy.parquet",
+  "name": "2009-07-06_part-00000-57814808-b12a-469b-8890-8b2790f6e992-c000.snappy.parquet",
+  "size": 47976,
+  "sha256": "ef716e669d1f30da2ff42c964ffbcd49bd7a46e3916320e37379c001d06c016d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-07/part-00000-66ab7b91-4762-40f3-b90f-6f0b891408ef-c000.snappy.parquet",
+  "name": "2009-07-07_part-00000-66ab7b91-4762-40f3-b90f-6f0b891408ef-c000.snappy.parquet",
+  "size": 40927,
+  "sha256": "db70b7c05de130f13523e3bb3581faf2f359614fe31551e9ca9ab9b9efcda83e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-08/part-00000-cef5ef0f-a07a-410b-aeb1-7c98459c11f8-c000.snappy.parquet",
+  "name": "2009-07-08_part-00000-cef5ef0f-a07a-410b-aeb1-7c98459c11f8-c000.snappy.parquet",
+  "size": 43175,
+  "sha256": "3bc6ebd124b0c0f271a3574350627706a9056afc1446ac47027f762daa027479"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-09/part-00000-7c152309-12c4-44a2-9a9b-97988ea57725-c000.snappy.parquet",
+  "name": "2009-07-09_part-00000-7c152309-12c4-44a2-9a9b-97988ea57725-c000.snappy.parquet",
+  "size": 48577,
+  "sha256": "8edd68dd54be89ec7164b418e773abf6473d526b6574b93f0848fee57eab9d0d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-10/part-00000-ad5a40eb-6ea8-4563-b161-050f0232f307-c000.snappy.parquet",
+  "name": "2009-07-10_part-00000-ad5a40eb-6ea8-4563-b161-050f0232f307-c000.snappy.parquet",
+  "size": 46521,
+  "sha256": "d225884f837b5a90e2f582e6beb96eb0ef5ae7bb369db1a04831fee00dcf15cc"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-11/part-00000-92b2240f-886f-4180-a2e7-c345c09637c8-c000.snappy.parquet",
+  "name": "2009-07-11_part-00000-92b2240f-886f-4180-a2e7-c345c09637c8-c000.snappy.parquet",
+  "size": 47406,
+  "sha256": "b44b6b922cc37c7af0cc5e0d37eebeff6d20a0a2b068a3f2b583c5e8cd38e2d3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-12/part-00000-773023ac-bce1-4357-80b6-0180df0886fd-c000.snappy.parquet",
+  "name": "2009-07-12_part-00000-773023ac-bce1-4357-80b6-0180df0886fd-c000.snappy.parquet",
+  "size": 44672,
+  "sha256": "e11f7f1ac6693259b8f6085b62bf5ecfdb5e3176d6f1e41f6ebb5b5ce4cbfef4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-13/part-00000-74380c16-e7f9-47b8-a264-182ccad2ee47-c000.snappy.parquet",
+  "name": "2009-07-13_part-00000-74380c16-e7f9-47b8-a264-182ccad2ee47-c000.snappy.parquet",
+  "size": 45096,
+  "sha256": "77bd78869a72e64e8631e72dff462b2c76d52005586a120b84bf32a61b28de53"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-14/part-00000-fd2f68e6-645c-4232-a506-479074b03d91-c000.snappy.parquet",
+  "name": "2009-07-14_part-00000-fd2f68e6-645c-4232-a506-479074b03d91-c000.snappy.parquet",
+  "size": 40929,
+  "sha256": "03ea3371074c7d994ec0235099f74412af774c8b390d389c0873ac12cc68f123"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-15/part-00000-a7872363-78d2-402a-96f9-4888ef8a7a62-c000.snappy.parquet",
+  "name": "2009-07-15_part-00000-a7872363-78d2-402a-96f9-4888ef8a7a62-c000.snappy.parquet",
+  "size": 29495,
+  "sha256": "99a69073d5a54f1bb9fcba90debe745f93e5624050b6803c653f182427728e70"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-16/part-00000-9d5ff0cf-1cda-49ad-9145-810553f6ab3b-c000.snappy.parquet",
+  "name": "2009-07-16_part-00000-9d5ff0cf-1cda-49ad-9145-810553f6ab3b-c000.snappy.parquet",
+  "size": 41813,
+  "sha256": "62ebca2464bed1a6e8f664bbb44151f71cd6c419a76c087298cb7db5e1c88f8d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-17/part-00000-8533d0c4-5485-4588-ac35-d728c6723cd1-c000.snappy.parquet",
+  "name": "2009-07-17_part-00000-8533d0c4-5485-4588-ac35-d728c6723cd1-c000.snappy.parquet",
+  "size": 30404,
+  "sha256": "5a0d888800e39f8682058f7a30bad5223dcd5a6efe244fc3d2c1e868ff4c5016"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-18/part-00000-70c0f3c0-3765-4f5c-81cb-4fbe2b3242a9-c000.snappy.parquet",
+  "name": "2009-07-18_part-00000-70c0f3c0-3765-4f5c-81cb-4fbe2b3242a9-c000.snappy.parquet",
+  "size": 9795,
+  "sha256": "6b4a22a726e6f592733b628ff673ddd8dd9f3a444425b813a8df341fd48b71ec"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-19/part-00000-16128768-dc02-4184-858d-eb5122c74d5d-c000.snappy.parquet",
+  "name": "2009-07-19_part-00000-16128768-dc02-4184-858d-eb5122c74d5d-c000.snappy.parquet",
+  "size": 41310,
+  "sha256": "72283167c5ef2bf7fa6777fc46d384d7e617bcefca930c92a8332e5533a045d9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-20/part-00000-1d005c3f-dc9c-4618-898c-f64f0fe69307-c000.snappy.parquet",
+  "name": "2009-07-20_part-00000-1d005c3f-dc9c-4618-898c-f64f0fe69307-c000.snappy.parquet",
+  "size": 88178,
+  "sha256": "baa22af97db04924c64b8f6d5f40a2448117fe8c8c0f859d81b89889bd168707"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-21/part-00000-9fa5876e-550e-44f4-8852-8c013b23aba3-c000.snappy.parquet",
+  "name": "2009-07-21_part-00000-9fa5876e-550e-44f4-8852-8c013b23aba3-c000.snappy.parquet",
+  "size": 47059,
+  "sha256": "0b2d471a13be828d9e1213fe81e70db2d15940066c480403aa4c3f63a888c221"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-22/part-00000-b45ba641-ab7f-4058-a507-a5e66db069a3-c000.snappy.parquet",
+  "name": "2009-07-22_part-00000-b45ba641-ab7f-4058-a507-a5e66db069a3-c000.snappy.parquet",
+  "size": 36593,
+  "sha256": "b17c66ef352cc08a6e7f2f32c8df1c3edbeeaa5f933d1c5f5a9541415b5c2f83"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-23/part-00000-802ec045-ca62-4ed6-98b1-45da9ee47418-c000.snappy.parquet",
+  "name": "2009-07-23_part-00000-802ec045-ca62-4ed6-98b1-45da9ee47418-c000.snappy.parquet",
+  "size": 44162,
+  "sha256": "d4c9b75b8db3acb5b863f04e0e97f5b4574b87d19ccf46eec36c0cd921f44565"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-24/part-00000-5b4dbb13-8931-463c-af2e-09a5cbad692c-c000.snappy.parquet",
+  "name": "2009-07-24_part-00000-5b4dbb13-8931-463c-af2e-09a5cbad692c-c000.snappy.parquet",
+  "size": 42757,
+  "sha256": "4f15c65fab6b6d5b3b5387c747c774c2ce5f5201542a6ab097772e7c8cbcb1c2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-25/part-00000-d2aa1cf1-64c9-4e29-ba5c-6e93ae47c99a-c000.snappy.parquet",
+  "name": "2009-07-25_part-00000-d2aa1cf1-64c9-4e29-ba5c-6e93ae47c99a-c000.snappy.parquet",
+  "size": 23254,
+  "sha256": "1ffa1b4db2ce3e379c886408c88e52ea8b85ee351b529ee2c6a81d424d20b7b3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-26/part-00000-97f39684-c04b-43b7-b4f0-fc317f7020b6-c000.snappy.parquet",
+  "name": "2009-07-26_part-00000-97f39684-c04b-43b7-b4f0-fc317f7020b6-c000.snappy.parquet",
+  "size": 18040,
+  "sha256": "1e1f237c9eda5c3944fcfd18c78b5c993405a4e03bf93ba83dcd7f62215f5015"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-27/part-00000-de2d894b-d06d-4be2-a0c6-3b01d3685d5e-c000.snappy.parquet",
+  "name": "2009-07-27_part-00000-de2d894b-d06d-4be2-a0c6-3b01d3685d5e-c000.snappy.parquet",
+  "size": 43236,
+  "sha256": "6cb2e9b14dd4e1c655c16d5d5c94de50338c9c1b2af4cdaf57b60c515a05ccc6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-28/part-00000-9ffab9f7-e9ee-484f-80ff-0b0dfa2bcda9-c000.snappy.parquet",
+  "name": "2009-07-28_part-00000-9ffab9f7-e9ee-484f-80ff-0b0dfa2bcda9-c000.snappy.parquet",
+  "size": 27550,
+  "sha256": "6f8d44c29314aff361a37f3f549076bb284025717f68a682a8ba698abdce226c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-29/part-00000-f67935b7-1f0d-4f7f-9248-9b5f314bbbc9-c000.snappy.parquet",
+  "name": "2009-07-29_part-00000-f67935b7-1f0d-4f7f-9248-9b5f314bbbc9-c000.snappy.parquet",
+  "size": 23130,
+  "sha256": "5bf920aa354f26e08e37985452a2c69017decf4bd05c60d8afa7a8312360ee69"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-30/part-00000-c98aed4d-30ac-4194-8a77-a8d8fa05274c-c000.snappy.parquet",
+  "name": "2009-07-30_part-00000-c98aed4d-30ac-4194-8a77-a8d8fa05274c-c000.snappy.parquet",
+  "size": 22320,
+  "sha256": "93a097f21556c33e7d8d62920d8483fb6b890cc63f4a4c8b295567a4083bc82b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-07-31/part-00000-d32c8e5c-3bac-428c-bd8e-97d828351206-c000.snappy.parquet",
+  "name": "2009-07-31_part-00000-d32c8e5c-3bac-428c-bd8e-97d828351206-c000.snappy.parquet",
+  "size": 16122,
+  "sha256": "63fd8e7ad6f63a75b613ef16956873fef55196905f38a7fb20b3a4d244c929c7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-01/part-00000-6eb4aa68-e61b-41b7-ab95-9e1f1c955cb7-c000.snappy.parquet",
+  "name": "2009-08-01_part-00000-6eb4aa68-e61b-41b7-ab95-9e1f1c955cb7-c000.snappy.parquet",
+  "size": 21401,
+  "sha256": "28d71207f4e3bc0d11115c45f73a07687c7bd64a903dfae81b3317095ab5eab2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-02/part-00000-2f0bc2d6-4f2b-4676-bf38-ef678c6dde50-c000.snappy.parquet",
+  "name": "2009-08-02_part-00000-2f0bc2d6-4f2b-4676-bf38-ef678c6dde50-c000.snappy.parquet",
+  "size": 19002,
+  "sha256": "cc66343f588f394386f6f94069898faa60033eb00e1b7a9ea53b5e2129cf4464"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-03/part-00000-4057f4cd-b3cc-4eed-b9c3-3a9478be651e-c000.snappy.parquet",
+  "name": "2009-08-03_part-00000-4057f4cd-b3cc-4eed-b9c3-3a9478be651e-c000.snappy.parquet",
+  "size": 13696,
+  "sha256": "d9d631c381aa146903cc85b132d0fa0ad1afc905bb7d681f9c4766a644e783eb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-04/part-00000-f64e3022-e98f-4855-b2da-7a3e35c42a4d-c000.snappy.parquet",
+  "name": "2009-08-04_part-00000-f64e3022-e98f-4855-b2da-7a3e35c42a4d-c000.snappy.parquet",
+  "size": 46577,
+  "sha256": "11ae9990960e8ddae5cc735ec45327b5207d33ef15161ea7a185721614c744fe"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-05/part-00000-2a26b218-c21b-4d06-a8ce-40ba8f194f80-c000.snappy.parquet",
+  "name": "2009-08-05_part-00000-2a26b218-c21b-4d06-a8ce-40ba8f194f80-c000.snappy.parquet",
+  "size": 49149,
+  "sha256": "14930b0de479cd1fc5b70a5e2510a95ad817b88f923567c2ad2c0198f9da040c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-06/part-00000-a862a5dd-ecb2-408a-89bd-2afc36bc9ef5-c000.snappy.parquet",
+  "name": "2009-08-06_part-00000-a862a5dd-ecb2-408a-89bd-2afc36bc9ef5-c000.snappy.parquet",
+  "size": 50543,
+  "sha256": "c566da09526a2e81c56bde800f9d0391dc6320c7375a995a6a36275d384bee98"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-07/part-00000-a0df965a-9b6d-409f-befd-6559eae64237-c000.snappy.parquet",
+  "name": "2009-08-07_part-00000-a0df965a-9b6d-409f-befd-6559eae64237-c000.snappy.parquet",
+  "size": 89458,
+  "sha256": "d85e0481606d7ec990ce2e6380b07ce6d2bfa672a79e2c571189cf29380a80f6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-08/part-00000-1b77de72-f439-449d-84cc-cf6553373c1e-c000.snappy.parquet",
+  "name": "2009-08-08_part-00000-1b77de72-f439-449d-84cc-cf6553373c1e-c000.snappy.parquet",
+  "size": 46080,
+  "sha256": "c941a1b51953599deb350c64f97c8bd5b308c8fd9f244595ceee02b893863a35"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-09/part-00000-0ccc56f2-bfd8-4537-9bdc-4df1a44d7c38-c000.snappy.parquet",
+  "name": "2009-08-09_part-00000-0ccc56f2-bfd8-4537-9bdc-4df1a44d7c38-c000.snappy.parquet",
+  "size": 55757,
+  "sha256": "8d77133a8d739fea67f7780d365568c32ddab7215859b842e0046a3b05361bd2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-10/part-00000-240b1af5-b149-498c-80e8-b3b80d7d9ffd-c000.snappy.parquet",
+  "name": "2009-08-10_part-00000-240b1af5-b149-498c-80e8-b3b80d7d9ffd-c000.snappy.parquet",
+  "size": 43615,
+  "sha256": "c58c9d84889791a50322d74465de69fc10248b3bca50d8f8bd9aa9d6fb6c6aee"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-11/part-00000-2963cbb0-abc0-4be0-8530-e44621720cfc-c000.snappy.parquet",
+  "name": "2009-08-11_part-00000-2963cbb0-abc0-4be0-8530-e44621720cfc-c000.snappy.parquet",
+  "size": 41316,
+  "sha256": "d37993dc944270e8e06635ae53bf219f8a99c9ebf8a5986dc94552bbbfdd8add"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-12/part-00000-3204a556-18aa-4446-a744-ca68bd43c63a-c000.snappy.parquet",
+  "name": "2009-08-12_part-00000-3204a556-18aa-4446-a744-ca68bd43c63a-c000.snappy.parquet",
+  "size": 37902,
+  "sha256": "be95683350e0f949b0aa83393421ade27b256fe84cbe9966091969db944bdfc7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-13/part-00000-a14c8846-49f2-4754-bada-3a9acdd5b52c-c000.snappy.parquet",
+  "name": "2009-08-13_part-00000-a14c8846-49f2-4754-bada-3a9acdd5b52c-c000.snappy.parquet",
+  "size": 48384,
+  "sha256": "b422c6045d677f85cf75f9354bae9a7757aa52a15189b73ba2f2c7cb8a256308"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-14/part-00000-dc47cd2a-807e-4531-8c5d-97368e5c24b3-c000.snappy.parquet",
+  "name": "2009-08-14_part-00000-dc47cd2a-807e-4531-8c5d-97368e5c24b3-c000.snappy.parquet",
+  "size": 37928,
+  "sha256": "b92d9ff11196f76dee24fd5df0f22dd79a0bac83d36f5a7677ccec2a0406d417"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-15/part-00000-56b7e750-1329-49e2-a3f2-5ac5f423b5d1-c000.snappy.parquet",
+  "name": "2009-08-15_part-00000-56b7e750-1329-49e2-a3f2-5ac5f423b5d1-c000.snappy.parquet",
+  "size": 20418,
+  "sha256": "53c181ffd33ca6ba740156c5ef6eecd59fe8e9c513688c149a7af64184f60d35"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-16/part-00000-b183a516-4411-41bc-8891-aafb9c86e648-c000.snappy.parquet",
+  "name": "2009-08-16_part-00000-b183a516-4411-41bc-8891-aafb9c86e648-c000.snappy.parquet",
+  "size": 17095,
+  "sha256": "d0105868afc1f52660837cb63c14187f16a7eb9a2e3887f96e67fb8c22d18505"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-17/part-00000-fc775948-a46b-4131-b2e6-92df2ac48142-c000.snappy.parquet",
+  "name": "2009-08-17_part-00000-fc775948-a46b-4131-b2e6-92df2ac48142-c000.snappy.parquet",
+  "size": 16123,
+  "sha256": "ddc6f03d3ba8a8e48a62552d449ac9561b53362c7538a7d44ef6e190efbf12fa"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-18/part-00000-48baa6d4-8ce3-42ec-9033-ffb177513476-c000.snappy.parquet",
+  "name": "2009-08-18_part-00000-48baa6d4-8ce3-42ec-9033-ffb177513476-c000.snappy.parquet",
+  "size": 12714,
+  "sha256": "dbabcb4f67bddf8b5595c1c000446f7c032cfff019e0bdac3367ddb84b112c24"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-19/part-00000-91580089-a5d7-4602-b0a6-ac078573f7b8-c000.snappy.parquet",
+  "name": "2009-08-19_part-00000-91580089-a5d7-4602-b0a6-ac078573f7b8-c000.snappy.parquet",
+  "size": 16579,
+  "sha256": "aa8e45baf08ebac8072c6d99b010a36d5aa40db6f9d04ed108cc95491ed438b1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-20/part-00000-fe935a8f-4a01-42c0-ba69-9064422683ff-c000.snappy.parquet",
+  "name": "2009-08-20_part-00000-fe935a8f-4a01-42c0-ba69-9064422683ff-c000.snappy.parquet",
+  "size": 18501,
+  "sha256": "5a35e64c424f6d3e28eee64dbba0690c30cf9369095cdf7df12ad576c0a8bdcd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-21/part-00000-bd3ff0ed-610a-4131-8262-5397ee94cd80-c000.snappy.parquet",
+  "name": "2009-08-21_part-00000-bd3ff0ed-610a-4131-8262-5397ee94cd80-c000.snappy.parquet",
+  "size": 14696,
+  "sha256": "c1ba9dcb0fb2250896f9e6b0ce902fc249eaf46b578b029ca3e4d394da91026d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-22/part-00000-0004500a-0806-43bd-9ac3-a742d34252b2-c000.snappy.parquet",
+  "name": "2009-08-22_part-00000-0004500a-0806-43bd-9ac3-a742d34252b2-c000.snappy.parquet",
+  "size": 11255,
+  "sha256": "9d065428bd685c6ebf0641f95b8b3bef3082dc996f748c4ae9079843bed15820"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-23/part-00000-7d858810-c08f-4381-9f83-de09c74484b9-c000.snappy.parquet",
+  "name": "2009-08-23_part-00000-7d858810-c08f-4381-9f83-de09c74484b9-c000.snappy.parquet",
+  "size": 15188,
+  "sha256": "86ce5ac5edd35a404fe85f6338e1ec62d48f6dcc13d6cace53ff1fdfb19ac048"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-24/part-00000-72314f5e-b687-4909-beca-3a1083194588-c000.snappy.parquet",
+  "name": "2009-08-24_part-00000-72314f5e-b687-4909-beca-3a1083194588-c000.snappy.parquet",
+  "size": 15211,
+  "sha256": "2d022a467d3b03361cdb9802eda2be064fd7a221d1fb15f02535cf68c740cbf9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-25/part-00000-0b5eb54e-c89b-47c1-a6f6-9896f12b2ec3-c000.snappy.parquet",
+  "name": "2009-08-25_part-00000-0b5eb54e-c89b-47c1-a6f6-9896f12b2ec3-c000.snappy.parquet",
+  "size": 31819,
+  "sha256": "60d47d3062e68a5bc7993857a9590d43617c2385d9eb8f01c10d170139fef50f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-26/part-00000-f5ec6ad9-f010-49cc-a0f7-3db5f5454342-c000.snappy.parquet",
+  "name": "2009-08-26_part-00000-f5ec6ad9-f010-49cc-a0f7-3db5f5454342-c000.snappy.parquet",
+  "size": 54179,
+  "sha256": "d94c412b47bf4fb3729c1f0f1a8f3cc9659270cef630e72c156f15f960cbb184"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-27/part-00000-0544c5bf-a58a-4269-95fd-5aee356ee2cd-c000.snappy.parquet",
+  "name": "2009-08-27_part-00000-0544c5bf-a58a-4269-95fd-5aee356ee2cd-c000.snappy.parquet",
+  "size": 21846,
+  "sha256": "263b4026905a194283ac0ae027f668c72309f2f81286f27f676d5a8999ac3ae9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-28/part-00000-cf68e4c3-5a2e-4819-8d37-cd457a0216c4-c000.snappy.parquet",
+  "name": "2009-08-28_part-00000-cf68e4c3-5a2e-4819-8d37-cd457a0216c4-c000.snappy.parquet",
+  "size": 43662,
+  "sha256": "897c4764fe66caa1476f8af03a40bb59056e4b516546b33a4cd1223d8592a4ec"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-29/part-00000-031359c3-ef4c-4fff-bfdc-2f0e591d8481-c000.snappy.parquet",
+  "name": "2009-08-29_part-00000-031359c3-ef4c-4fff-bfdc-2f0e591d8481-c000.snappy.parquet",
+  "size": 45099,
+  "sha256": "3c54b9eadd1937b64db07a63315d61ad21d5fff2c0477669b11079406e8d7989"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-30/part-00000-a9858c10-ecb1-40bb-bf94-5f921798c80c-c000.snappy.parquet",
+  "name": "2009-08-30_part-00000-a9858c10-ecb1-40bb-bf94-5f921798c80c-c000.snappy.parquet",
+  "size": 60972,
+  "sha256": "9bf184143e64a4b029068cc3e8a13aa650dff10090566b5c6f6258734ec3c1ad"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-08-31/part-00000-99183276-e248-49c5-92cb-faad469d69e4-c000.snappy.parquet",
+  "name": "2009-08-31_part-00000-99183276-e248-49c5-92cb-faad469d69e4-c000.snappy.parquet",
+  "size": 56800,
+  "sha256": "be04e7883c86b0f357307d8f78bc60b5b2856ebebea35b3d9c2c318ca1f92578"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-01/part-00000-e9f5c8f8-5035-4a55-9567-82a815ec9009-c000.snappy.parquet",
+  "name": "2009-09-01_part-00000-e9f5c8f8-5035-4a55-9567-82a815ec9009-c000.snappy.parquet",
+  "size": 44843,
+  "sha256": "810e5b1cb3629a802e9ab1b3eb8e36337a7cb423d66ed47c8d77dd6691434dbd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-02/part-00000-39717d5e-72a6-478e-bb2f-7d7a3b9c9f39-c000.snappy.parquet",
+  "name": "2009-09-02_part-00000-39717d5e-72a6-478e-bb2f-7d7a3b9c9f39-c000.snappy.parquet",
+  "size": 39462,
+  "sha256": "897b605b951514858fe06e7d3c143b74d87c63739efeb4a6e74d7dd9b33712c7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-03/part-00000-7381a4ac-8868-4d3f-a2bd-04b934f4110f-c000.snappy.parquet",
+  "name": "2009-09-03_part-00000-7381a4ac-8868-4d3f-a2bd-04b934f4110f-c000.snappy.parquet",
+  "size": 47350,
+  "sha256": "1ae2834d331ad401d8b0ab642a0076568ac91e37578999d289d6c848ae64be4d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-04/part-00000-99f46540-1a75-4348-a3ee-d2672fffc411-c000.snappy.parquet",
+  "name": "2009-09-04_part-00000-99f46540-1a75-4348-a3ee-d2672fffc411-c000.snappy.parquet",
+  "size": 38548,
+  "sha256": "bb6dadbcfc4662410189f60d2dfa6e6a5a76cf8686f735decd58157fc550cf54"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-05/part-00000-0f8f6b0a-b119-4b5a-8445-e809e9db1499-c000.snappy.parquet",
+  "name": "2009-09-05_part-00000-0f8f6b0a-b119-4b5a-8445-e809e9db1499-c000.snappy.parquet",
+  "size": 44207,
+  "sha256": "eabeec8dca1b1afdf966c7b9b74f60dd33e7cb56ffa6c21aa1e9ccad809c9845"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-06/part-00000-fc74a844-53c9-4f11-bca4-30edce04cce4-c000.snappy.parquet",
+  "name": "2009-09-06_part-00000-fc74a844-53c9-4f11-bca4-30edce04cce4-c000.snappy.parquet",
+  "size": 40360,
+  "sha256": "a3ef60aecdccbdf2f3b0f1b474ab02cad3704c1c493dad4fcf43a5b29acf5d04"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-07/part-00000-68fc0c70-0fe3-4a9c-a175-531862c32380-c000.snappy.parquet",
+  "name": "2009-09-07_part-00000-68fc0c70-0fe3-4a9c-a175-531862c32380-c000.snappy.parquet",
+  "size": 55085,
+  "sha256": "43a39ef17cbe0a3fe4a54b090d82c8d934fb04bb3291c49c04a0fc57e50ee8d1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-08/part-00000-318be45e-b3cf-4fb5-8873-db712705de37-c000.snappy.parquet",
+  "name": "2009-09-08_part-00000-318be45e-b3cf-4fb5-8873-db712705de37-c000.snappy.parquet",
+  "size": 40863,
+  "sha256": "5b31286a1ebb4284cce9c2b87bf5a23957c9d4eeaab6fbd7c948f335379e8753"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-09/part-00000-8efe11d1-7096-4984-98f5-bbd6cf77bdc8-c000.snappy.parquet",
+  "name": "2009-09-09_part-00000-8efe11d1-7096-4984-98f5-bbd6cf77bdc8-c000.snappy.parquet",
+  "size": 33710,
+  "sha256": "9b8405740e8fdf2eb2fe9d6b31472c6ba69878ad20a99fce3b106f186fe24af6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-10/part-00000-4bfa1311-a477-406b-9e4c-b813fe71f761-c000.snappy.parquet",
+  "name": "2009-09-10_part-00000-4bfa1311-a477-406b-9e4c-b813fe71f761-c000.snappy.parquet",
+  "size": 40000,
+  "sha256": "74d686ebe1d61bfd2d575babf2889e098667c9f89633b0c83a49f195207d355e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-11/part-00000-bfc4c793-699d-4ab0-91d6-736597d814e5-c000.snappy.parquet",
+  "name": "2009-09-11_part-00000-bfc4c793-699d-4ab0-91d6-736597d814e5-c000.snappy.parquet",
+  "size": 39929,
+  "sha256": "074e84bf8b4a2f990b177a1e498769efba2c2318aceaf173ab739102db27c0f0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-12/part-00000-59dcf2bf-b179-44ab-9a37-1054a1bfabfb-c000.snappy.parquet",
+  "name": "2009-09-12_part-00000-59dcf2bf-b179-44ab-9a37-1054a1bfabfb-c000.snappy.parquet",
+  "size": 40802,
+  "sha256": "b20653587946f20f92aa878d0e6bfd51e849c5a865304307e616579524700cb1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-13/part-00000-41dd1493-edd0-462c-bc9f-8cc3a1582741-c000.snappy.parquet",
+  "name": "2009-09-13_part-00000-41dd1493-edd0-462c-bc9f-8cc3a1582741-c000.snappy.parquet",
+  "size": 43490,
+  "sha256": "25d87e9472277bfe5c3a6a62fb7dd0f3705bddefca58d4c93a774055df63200f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-14/part-00000-9b080ff6-305e-4af8-8e23-ebb772abc504-c000.snappy.parquet",
+  "name": "2009-09-14_part-00000-9b080ff6-305e-4af8-8e23-ebb772abc504-c000.snappy.parquet",
+  "size": 43225,
+  "sha256": "e747654d291c1de71c8314e29003751c5acc2e050e471eea232cade7b5ee2c7a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-15/part-00000-60d44970-2a15-4e2e-893d-7d0ea9e67984-c000.snappy.parquet",
+  "name": "2009-09-15_part-00000-60d44970-2a15-4e2e-893d-7d0ea9e67984-c000.snappy.parquet",
+  "size": 29039,
+  "sha256": "634469cc332d5e76a818155b7b2bfa55ae497702d03a5ede1e76533adf1026ae"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-16/part-00000-e62a43ef-81c1-4a7d-9f0f-99a4f56f86ed-c000.snappy.parquet",
+  "name": "2009-09-16_part-00000-e62a43ef-81c1-4a7d-9f0f-99a4f56f86ed-c000.snappy.parquet",
+  "size": 52227,
+  "sha256": "3554b731ec8103d2cf2a4583a6e6387d62baade27d4549ecc18a6bd60a2c7479"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-17/part-00000-a86409aa-9174-4a31-b882-3fddb2b63f66-c000.snappy.parquet",
+  "name": "2009-09-17_part-00000-a86409aa-9174-4a31-b882-3fddb2b63f66-c000.snappy.parquet",
+  "size": 87844,
+  "sha256": "6568314f7203007e7e85270ecfe932a729b82f2c5b2f57b5c6a28ab81fd6c3d8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-18/part-00000-3beb8f4c-5b5d-4e2f-963a-6d8dc36f3f5c-c000.snappy.parquet",
+  "name": "2009-09-18_part-00000-3beb8f4c-5b5d-4e2f-963a-6d8dc36f3f5c-c000.snappy.parquet",
+  "size": 45158,
+  "sha256": "140847c9e66bccbc24c0c5c291dda8a20ee732773d6ba887bac1efa093cdbc1c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-19/part-00000-ae2857f8-6389-4c2b-ad18-d1b43a9348f7-c000.snappy.parquet",
+  "name": "2009-09-19_part-00000-ae2857f8-6389-4c2b-ad18-d1b43a9348f7-c000.snappy.parquet",
+  "size": 43248,
+  "sha256": "19f640f46ca273edf719ec94e550ed6487474e297ca89ebcdcd2c2b0a23878b3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-20/part-00000-526840df-bc7f-4a14-829a-8b1f9310c7bb-c000.snappy.parquet",
+  "name": "2009-09-20_part-00000-526840df-bc7f-4a14-829a-8b1f9310c7bb-c000.snappy.parquet",
+  "size": 45065,
+  "sha256": "456b0335d5968c63789f80ac3cb2f0c7bf31cdaf1a83c7c2217dc9ff7b68d962"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-21/part-00000-95079e21-fb65-43be-830f-9192f41699a7-c000.snappy.parquet",
+  "name": "2009-09-21_part-00000-95079e21-fb65-43be-830f-9192f41699a7-c000.snappy.parquet",
+  "size": 49045,
+  "sha256": "146e574479fa310d96183a04c05e1dc955d7f3478f5ffded5276ab93ddc24a67"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-22/part-00000-30ea21b1-5cfe-4810-b9a0-993feb94020d-c000.snappy.parquet",
+  "name": "2009-09-22_part-00000-30ea21b1-5cfe-4810-b9a0-993feb94020d-c000.snappy.parquet",
+  "size": 39086,
+  "sha256": "83e101183be4488ad801218bf5665ccba2d36b6310b564d1c2c5d8f8e3a3b98a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-23/part-00000-7aa64264-2627-41bb-a9e7-eaf29d4f7924-c000.snappy.parquet",
+  "name": "2009-09-23_part-00000-7aa64264-2627-41bb-a9e7-eaf29d4f7924-c000.snappy.parquet",
+  "size": 25207,
+  "sha256": "53ac14109a2fdc34e08fbbc16e6c0475fd567b58f2684153c7ae8022fbb79022"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-24/part-00000-9b062964-79a3-4249-b9bd-d89504085e0a-c000.snappy.parquet",
+  "name": "2009-09-24_part-00000-9b062964-79a3-4249-b9bd-d89504085e0a-c000.snappy.parquet",
+  "size": 53699,
+  "sha256": "0797cd907f3e8c8eaf545facf27c4e65a9126832523259abd8c81214050e5046"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-25/part-00000-887cab8e-3cda-4567-8baf-d1c7e6b26fd8-c000.snappy.parquet",
+  "name": "2009-09-25_part-00000-887cab8e-3cda-4567-8baf-d1c7e6b26fd8-c000.snappy.parquet",
+  "size": 66086,
+  "sha256": "d2d9d11be2f857ec8310045ab82da506f2e0e6bae7968af4df0d34cd2de966cb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-26/part-00000-71c621e6-1a94-4f0a-9fb3-50a5ac6a09ea-c000.snappy.parquet",
+  "name": "2009-09-26_part-00000-71c621e6-1a94-4f0a-9fb3-50a5ac6a09ea-c000.snappy.parquet",
+  "size": 55489,
+  "sha256": "d6111441f54a8d752a241981d3f55d01721c1df55b5a2f63f2ddc31e2fa1dcc6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-27/part-00000-1a4e00b0-f2d7-4c8b-9b8d-d70fcf8892ff-c000.snappy.parquet",
+  "name": "2009-09-27_part-00000-1a4e00b0-f2d7-4c8b-9b8d-d70fcf8892ff-c000.snappy.parquet",
+  "size": 60333,
+  "sha256": "87168b7a9f0cd866fef62711cc83c46e859d9112366d8fb83c4965cd17023ebf"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-28/part-00000-c553f472-0655-4a13-b1a5-9fb6bf34bc99-c000.snappy.parquet",
+  "name": "2009-09-28_part-00000-c553f472-0655-4a13-b1a5-9fb6bf34bc99-c000.snappy.parquet",
+  "size": 48345,
+  "sha256": "23fe7fd4f5e95c6dc62d3d390d50b871c5ed7e54b667e31833a315cd2a252706"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-29/part-00000-9b5cfc31-7f79-4508-aa36-554c4b319519-c000.snappy.parquet",
+  "name": "2009-09-29_part-00000-9b5cfc31-7f79-4508-aa36-554c4b319519-c000.snappy.parquet",
+  "size": 70322,
+  "sha256": "e53f4a4c49fc4d48c51b4f237a8ad4c22de2079eaf63277cc84f89964aa1a2e7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-09-30/part-00000-77b3a990-7481-4104-9d0c-8f02f3cd3bdb-c000.snappy.parquet",
+  "name": "2009-09-30_part-00000-77b3a990-7481-4104-9d0c-8f02f3cd3bdb-c000.snappy.parquet",
+  "size": 48416,
+  "sha256": "dd2267eebeb9dbf22d8028975238db9842a2ce12f5ebf4f86fbbaf8b5a849ff1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-01/part-00000-3858435e-eee1-49d7-b4c4-e63b5c6fac2c-c000.snappy.parquet",
+  "name": "2009-10-01_part-00000-3858435e-eee1-49d7-b4c4-e63b5c6fac2c-c000.snappy.parquet",
+  "size": 47007,
+  "sha256": "32d6371e3ccf2d72b114ffc6631872f0f5fb34bd7cc2b51cefd6a0ed5d91f137"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-02/part-00000-8f536132-579d-435f-8779-6251ec7d9eb7-c000.snappy.parquet",
+  "name": "2009-10-02_part-00000-8f536132-579d-435f-8779-6251ec7d9eb7-c000.snappy.parquet",
+  "size": 51165,
+  "sha256": "d62e5fabc9ff24bbe49f0c6d5a1ca2bbd1a338687b6b3fd90ff50633b2591c33"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-03/part-00000-9596f443-525d-4f01-a07c-0330f8a27442-c000.snappy.parquet",
+  "name": "2009-10-03_part-00000-9596f443-525d-4f01-a07c-0330f8a27442-c000.snappy.parquet",
+  "size": 35621,
+  "sha256": "05edcb3e9a8194ad7457137af7b9decb7e7b122035d318da0091163fbb21c6c9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-04/part-00000-6dc38fee-3c15-4db8-a12b-c387b364f490-c000.snappy.parquet",
+  "name": "2009-10-04_part-00000-6dc38fee-3c15-4db8-a12b-c387b364f490-c000.snappy.parquet",
+  "size": 33254,
+  "sha256": "4e113c00f1a18030e661c36d12913fc81d418324e07c5b53ab24b77e7f07110b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-05/part-00000-afb9e984-25c5-458c-a588-ed2df88bfbbb-c000.snappy.parquet",
+  "name": "2009-10-05_part-00000-afb9e984-25c5-458c-a588-ed2df88bfbbb-c000.snappy.parquet",
+  "size": 34157,
+  "sha256": "7830d5201532e48d610f4043853390c857c2b60763beefcc0a34a3b51b678d45"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-06/part-00000-bcf6a7cb-26a3-4085-af44-407ffd2e893c-c000.snappy.parquet",
+  "name": "2009-10-06_part-00000-bcf6a7cb-26a3-4085-af44-407ffd2e893c-c000.snappy.parquet",
+  "size": 40402,
+  "sha256": "0aad33640462bb585f773cf2df9b15c52d7dcf93e51b8e0e3e46b1f50e2c864f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-07/part-00000-51e5e8d2-c41a-4005-841b-467190203166-c000.snappy.parquet",
+  "name": "2009-10-07_part-00000-51e5e8d2-c41a-4005-841b-467190203166-c000.snappy.parquet",
+  "size": 36598,
+  "sha256": "c5373afb633de9f5658f4c3f3a91b542833eb1b9bc64b3f44777264ca3f4bb49"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-08/part-00000-8006bdb4-a721-4c8e-84c5-1cb47142b584-c000.snappy.parquet",
+  "name": "2009-10-08_part-00000-8006bdb4-a721-4c8e-84c5-1cb47142b584-c000.snappy.parquet",
+  "size": 41330,
+  "sha256": "351c47a6ee2592c62c856df206565c966f89210622ad1b3539d2090023e65671"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-09/part-00000-ff299e85-0314-4fe3-b3b3-7586c0b7d909-c000.snappy.parquet",
+  "name": "2009-10-09_part-00000-ff299e85-0314-4fe3-b3b3-7586c0b7d909-c000.snappy.parquet",
+  "size": 45381,
+  "sha256": "7719615da4c92c9a93be037e05c3fa635ee3c646ab7f8e3b7b041bad9a058470"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-10/part-00000-a51e9077-5089-4841-9da2-2fa0a9c8c3da-c000.snappy.parquet",
+  "name": "2009-10-10_part-00000-a51e9077-5089-4841-9da2-2fa0a9c8c3da-c000.snappy.parquet",
+  "size": 44579,
+  "sha256": "ffc5eba4b6e9f0544766f813d884e34c3531403746631da6cebb33a5798a9190"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-11/part-00000-30562397-257b-4b3d-88be-6428378fbf7c-c000.snappy.parquet",
+  "name": "2009-10-11_part-00000-30562397-257b-4b3d-88be-6428378fbf7c-c000.snappy.parquet",
+  "size": 43253,
+  "sha256": "079913d79b3df85892e9080f48a54073b27eb45454a59ecf94296efcd9eb3a01"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-12/part-00000-19731e42-874d-4b1f-8fca-2a4ebedb39e3-c000.snappy.parquet",
+  "name": "2009-10-12_part-00000-19731e42-874d-4b1f-8fca-2a4ebedb39e3-c000.snappy.parquet",
+  "size": 67095,
+  "sha256": "d033e6a3d57c93bb4b7e98ab28ef4ed5867d1e303c943532c2e400a8796e3d64"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-13/part-00000-b4d63319-96fa-4620-b296-19663812fc26-c000.snappy.parquet",
+  "name": "2009-10-13_part-00000-b4d63319-96fa-4620-b296-19663812fc26-c000.snappy.parquet",
+  "size": 35111,
+  "sha256": "095b47d4b2ed7a8fa494d47dd948bea65927bb85b72791bf9bb668e7559bcb17"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-14/part-00000-878bf5da-33e1-4ab1-bdc1-29eff5bc3a10-c000.snappy.parquet",
+  "name": "2009-10-14_part-00000-878bf5da-33e1-4ab1-bdc1-29eff5bc3a10-c000.snappy.parquet",
+  "size": 40919,
+  "sha256": "a39c47ec96b39eac1f4d89da281e3b1d5f68d9d2e20370f8394e15744abf10b9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-15/part-00000-9b92ea6e-58e2-4e91-80dc-c5b2442c768f-c000.snappy.parquet",
+  "name": "2009-10-15_part-00000-9b92ea6e-58e2-4e91-80dc-c5b2442c768f-c000.snappy.parquet",
+  "size": 41751,
+  "sha256": "ad86f6cad3a489291563556888a2b27f86231eba3c9aead24c970bfa555272d9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-16/part-00000-f14e6c44-2883-4b06-9ce4-e00b55c0dfc8-c000.snappy.parquet",
+  "name": "2009-10-16_part-00000-f14e6c44-2883-4b06-9ce4-e00b55c0dfc8-c000.snappy.parquet",
+  "size": 70389,
+  "sha256": "5d08a413abeb3585af294d3547dd5a786c1583e02f060046fbbaec8c48e298b3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-17/part-00000-226315f7-6540-4654-8144-a38705badd88-c000.snappy.parquet",
+  "name": "2009-10-17_part-00000-226315f7-6540-4654-8144-a38705badd88-c000.snappy.parquet",
+  "size": 35188,
+  "sha256": "69756f297bd0e4be1de332f4527dd1df71c1bac1cccf608123aa04b12a48395c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-18/part-00000-3ad9f2c5-495e-49ed-a354-5f9e6029d5c8-c000.snappy.parquet",
+  "name": "2009-10-18_part-00000-3ad9f2c5-495e-49ed-a354-5f9e6029d5c8-c000.snappy.parquet",
+  "size": 51143,
+  "sha256": "73b2737f5b5886686c6eb9856e6cc7d33c0e62d551d7451e776793ad988d48b9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-19/part-00000-6565b6bb-1a19-4292-8fbe-b6bbe761d816-c000.snappy.parquet",
+  "name": "2009-10-19_part-00000-6565b6bb-1a19-4292-8fbe-b6bbe761d816-c000.snappy.parquet",
+  "size": 61067,
+  "sha256": "5157c86cd437d942a2f8804c9ebcbccb459dd4be50b9af82e77fedfb82073c8b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-20/part-00000-393c5c35-67ed-44f6-89e6-1e2c6cf06fc4-c000.snappy.parquet",
+  "name": "2009-10-20_part-00000-393c5c35-67ed-44f6-89e6-1e2c6cf06fc4-c000.snappy.parquet",
+  "size": 93307,
+  "sha256": "879540998cc36fe3e83f49a12eb086342b6e9adf0f3b819178b6abba1f4968cd"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-21/part-00000-417666e3-84c9-4fcd-b21d-ec8e14a33909-c000.snappy.parquet",
+  "name": "2009-10-21_part-00000-417666e3-84c9-4fcd-b21d-ec8e14a33909-c000.snappy.parquet",
+  "size": 57957,
+  "sha256": "c7e6927f165902a6948b1fbb0870a64688892aac82e9da9235012758fbe955d8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-22/part-00000-fbd2c003-6f22-4159-a915-5deedc47ad90-c000.snappy.parquet",
+  "name": "2009-10-22_part-00000-fbd2c003-6f22-4159-a915-5deedc47ad90-c000.snappy.parquet",
+  "size": 70825,
+  "sha256": "993874a60167f34bddd930b4fb7130009fe1a302538cb886cbedf76960ee66ef"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-23/part-00000-f479c23f-2f1b-4fea-b521-00eedde97e6d-c000.snappy.parquet",
+  "name": "2009-10-23_part-00000-f479c23f-2f1b-4fea-b521-00eedde97e6d-c000.snappy.parquet",
+  "size": 50145,
+  "sha256": "5df29666d80771a5410cd6e7ec238ab490e7a69d79be4fe891db5ff8d2387d19"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-24/part-00000-6d30c8f9-563f-4c20-9d37-c89c7af20e56-c000.snappy.parquet",
+  "name": "2009-10-24_part-00000-6d30c8f9-563f-4c20-9d37-c89c7af20e56-c000.snappy.parquet",
+  "size": 46459,
+  "sha256": "3b9fb1bd0b8d6c6c86a10e809f293d2fef600f55cdc768eb1c30164827130817"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-25/part-00000-d8b81821-43a0-4eb6-9d6d-739216d56647-c000.snappy.parquet",
+  "name": "2009-10-25_part-00000-d8b81821-43a0-4eb6-9d6d-739216d56647-c000.snappy.parquet",
+  "size": 44128,
+  "sha256": "7282bac99ae35f001fd8c08d784a29908b1d482502b7311bb3a07453042df5e0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-26/part-00000-4806a5ce-2fb4-4ad3-ad53-c28791cb5ddb-c000.snappy.parquet",
+  "name": "2009-10-26_part-00000-4806a5ce-2fb4-4ad3-ad53-c28791cb5ddb-c000.snappy.parquet",
+  "size": 41876,
+  "sha256": "5c50e04ac70bb125fd5c6e70aa8c14f4d799ae86038268b69cd3552c0306e496"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-27/part-00000-ff9b8787-b722-4b02-9d1e-86594e509e57-c000.snappy.parquet",
+  "name": "2009-10-27_part-00000-ff9b8787-b722-4b02-9d1e-86594e509e57-c000.snappy.parquet",
+  "size": 50368,
+  "sha256": "fd5c358ee720c9b70cef686886b3cd0c12ce3397c9785eb1a298752ba36c5ef5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-28/part-00000-f9c327f9-d875-4713-bfe3-a00ec6de5dbe-c000.snappy.parquet",
+  "name": "2009-10-28_part-00000-f9c327f9-d875-4713-bfe3-a00ec6de5dbe-c000.snappy.parquet",
+  "size": 39430,
+  "sha256": "c95a517af630c347b1db1b43b6376e9c22b0c42eae1b9e38273abd62c8c87b86"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-29/part-00000-a75225fb-0620-4978-a9bf-d455ba4a3bdc-c000.snappy.parquet",
+  "name": "2009-10-29_part-00000-a75225fb-0620-4978-a9bf-d455ba4a3bdc-c000.snappy.parquet",
+  "size": 49661,
+  "sha256": "bab99728e857e35118cefb1a125123a4426bc7249990cc79da7a9e50c00e84b9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-30/part-00000-fc4c218c-453a-475b-8479-03975af69f15-c000.snappy.parquet",
+  "name": "2009-10-30_part-00000-fc4c218c-453a-475b-8479-03975af69f15-c000.snappy.parquet",
+  "size": 36475,
+  "sha256": "6be6351498944f44f8893ca021eb8f912100e2c43c73a7bb741871c3ce115adb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-10-31/part-00000-ab1cdcb5-57c1-40a0-b6ea-f09ca1ef8380-c000.snappy.parquet",
+  "name": "2009-10-31_part-00000-ab1cdcb5-57c1-40a0-b6ea-f09ca1ef8380-c000.snappy.parquet",
+  "size": 29982,
+  "sha256": "8f8cbdf5a64823b4ed43bf30bda9c6bd55cb036dd280d1ad633f60e2df3b4537"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-01/part-00000-4e5d923d-c78d-480e-a38a-6e91d0080fe9-c000.snappy.parquet",
+  "name": "2009-11-01_part-00000-4e5d923d-c78d-480e-a38a-6e91d0080fe9-c000.snappy.parquet",
+  "size": 19985,
+  "sha256": "dbf5cb116d6c89abe2649848f8a7e3e7827d570a1b1e76e5b43b0b0cee4eab0e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-02/part-00000-405e6ff1-1c0d-4684-807c-3eaa8867f5dc-c000.snappy.parquet",
+  "name": "2009-11-02_part-00000-405e6ff1-1c0d-4684-807c-3eaa8867f5dc-c000.snappy.parquet",
+  "size": 23745,
+  "sha256": "a2da52d222ef3123d045b813dd8d6fb4bafb6ce73d20b347d79d2c7216c3c642"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-03/part-00000-3ed9dc37-74af-4f43-9353-aa94885b36e6-c000.snappy.parquet",
+  "name": "2009-11-03_part-00000-3ed9dc37-74af-4f43-9353-aa94885b36e6-c000.snappy.parquet",
+  "size": 37488,
+  "sha256": "f71b921c87e3ce3ad2c552e4934d2becd32eed4235e76dc5d5c9e4cd2de29ee4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-04/part-00000-9988bf14-0918-404b-a83b-e1abf2347e79-c000.snappy.parquet",
+  "name": "2009-11-04_part-00000-9988bf14-0918-404b-a83b-e1abf2347e79-c000.snappy.parquet",
+  "size": 59473,
+  "sha256": "6dc167aacb2830ea666921023c652c047a58aebe129ca6da4e93f00fd94bb445"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-05/part-00000-4ec0762f-859f-4401-8fac-beddc9e30dab-c000.snappy.parquet",
+  "name": "2009-11-05_part-00000-4ec0762f-859f-4401-8fac-beddc9e30dab-c000.snappy.parquet",
+  "size": 35194,
+  "sha256": "c6a3c97547cb770f96fca2024dcea1bc30ce1c769aa10a8827adf0fb611471a0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-06/part-00000-81643076-c47b-4349-9769-1be0ee5341de-c000.snappy.parquet",
+  "name": "2009-11-06_part-00000-81643076-c47b-4349-9769-1be0ee5341de-c000.snappy.parquet",
+  "size": 37476,
+  "sha256": "a0791ab430651d89d3e4e849bdd8fad50c5807192b9034863a2d9dcc5fc3016a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-07/part-00000-d1b0d85e-891b-412d-9970-6e060a2bde54-c000.snappy.parquet",
+  "name": "2009-11-07_part-00000-d1b0d85e-891b-412d-9970-6e060a2bde54-c000.snappy.parquet",
+  "size": 40864,
+  "sha256": "8b586fd8278ff7ee9b23db378588c021a5d8fb0b5dbf25501ee47039cb285917"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-08/part-00000-4f47290a-7b11-41a2-b58b-1a6df83dd332-c000.snappy.parquet",
+  "name": "2009-11-08_part-00000-4f47290a-7b11-41a2-b58b-1a6df83dd332-c000.snappy.parquet",
+  "size": 42699,
+  "sha256": "602e81e93876bb938c00c8e11921c541a3884aea2d88ae0079d2b0943924b5fe"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-09/part-00000-e65a1965-fe52-4086-8022-be36479123d0-c000.snappy.parquet",
+  "name": "2009-11-09_part-00000-e65a1965-fe52-4086-8022-be36479123d0-c000.snappy.parquet",
+  "size": 38598,
+  "sha256": "26d9486f797dc9741c8b10d81a91536bf0b0e33452e171b344cb745384361336"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-10/part-00000-f2d685b8-7743-48a8-a339-d5e71c190600-c000.snappy.parquet",
+  "name": "2009-11-10_part-00000-f2d685b8-7743-48a8-a339-d5e71c190600-c000.snappy.parquet",
+  "size": 45117,
+  "sha256": "b5794f7005328fb450299faf1432703657c77e25e82bd5dc7ac5624a7c614a48"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-11/part-00000-ae57dc03-5d16-46e7-9fc9-a283e64c7602-c000.snappy.parquet",
+  "name": "2009-11-11_part-00000-ae57dc03-5d16-46e7-9fc9-a283e64c7602-c000.snappy.parquet",
+  "size": 66805,
+  "sha256": "408f61270270e97f9ea885a029c6be3bf32f58f8825c5c544f76946570eb2285"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-12/part-00000-6e9eade0-3c4a-45fd-8b66-c07ee9a7ea9e-c000.snappy.parquet",
+  "name": "2009-11-12_part-00000-6e9eade0-3c4a-45fd-8b66-c07ee9a7ea9e-c000.snappy.parquet",
+  "size": 39402,
+  "sha256": "ef0a26d54b859334866597b6815a02a9e4187e9b2651ff954b1d15cd332c1a36"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-13/part-00000-e1458ce0-8d60-4f2a-a47d-31d978922212-c000.snappy.parquet",
+  "name": "2009-11-13_part-00000-e1458ce0-8d60-4f2a-a47d-31d978922212-c000.snappy.parquet",
+  "size": 58329,
+  "sha256": "1fe67f0ff74a45b5226ae8c5daeb27bf02c11f74b8a38fdacf052f66a091a57c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-14/part-00000-e34de3b1-0c1e-43c3-995f-0659dc696bb7-c000.snappy.parquet",
+  "name": "2009-11-14_part-00000-e34de3b1-0c1e-43c3-995f-0659dc696bb7-c000.snappy.parquet",
+  "size": 45541,
+  "sha256": "7f612ca2e52123a39fb502576795de7e3dbf824accea1cbda607075b9dacd8ad"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-15/part-00000-48e2b5be-6b31-4fb1-889f-61363a0d49a9-c000.snappy.parquet",
+  "name": "2009-11-15_part-00000-48e2b5be-6b31-4fb1-889f-61363a0d49a9-c000.snappy.parquet",
+  "size": 53510,
+  "sha256": "41d0168a541fea95815be4c40cace4174ebc66e1a7d7ed9b9f3eead0109e71a1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-16/part-00000-d109bbe4-1892-49d3-91cb-2376aeda20e1-c000.snappy.parquet",
+  "name": "2009-11-16_part-00000-d109bbe4-1892-49d3-91cb-2376aeda20e1-c000.snappy.parquet",
+  "size": 54060,
+  "sha256": "35f35f8514e7c38452ef1b48eaa5d501aa25057fd892af00d8f27ef9b0f1cd4d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-17/part-00000-4dbc1ad2-b08c-456f-98d0-3d5a51e19146-c000.snappy.parquet",
+  "name": "2009-11-17_part-00000-4dbc1ad2-b08c-456f-98d0-3d5a51e19146-c000.snappy.parquet",
+  "size": 51660,
+  "sha256": "c419f7815cba6aaa80f7999a7d78e1d3c20b6613d120e706fd69c5308865e69c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-18/part-00000-9156a5a7-3217-429b-a67d-7e3437a55d31-c000.snappy.parquet",
+  "name": "2009-11-18_part-00000-9156a5a7-3217-429b-a67d-7e3437a55d31-c000.snappy.parquet",
+  "size": 45496,
+  "sha256": "82663f032cff13550aa69bd808d5903048a1b14bf39583fabd3879c0212791d8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-19/part-00000-c9f8002c-9a14-432b-8b46-95e3981bb278-c000.snappy.parquet",
+  "name": "2009-11-19_part-00000-c9f8002c-9a14-432b-8b46-95e3981bb278-c000.snappy.parquet",
+  "size": 79769,
+  "sha256": "3a6fb1b8fdab3c9a470536daa732713e1ab36871ed884829b7a80ab98607788b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-20/part-00000-f2a1dbf5-5caf-4852-b1e7-4123f2687b02-c000.snappy.parquet",
+  "name": "2009-11-20_part-00000-f2a1dbf5-5caf-4852-b1e7-4123f2687b02-c000.snappy.parquet",
+  "size": 48866,
+  "sha256": "a899d27b572cd851c478a5bca0a15b0c29f99b5308fddaf23368e1d72f203f03"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-21/part-00000-9142cc29-175a-4524-8b05-611341d6e9e5-c000.snappy.parquet",
+  "name": "2009-11-21_part-00000-9142cc29-175a-4524-8b05-611341d6e9e5-c000.snappy.parquet",
+  "size": 42816,
+  "sha256": "cb37a44c7a0e8a39b05bd6eadc1ec0f6332e886f7728faf5824742c3872b6b0e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-22/part-00000-c1409f55-e6e3-4ab3-a307-8abf362a6332-c000.snappy.parquet",
+  "name": "2009-11-22_part-00000-c1409f55-e6e3-4ab3-a307-8abf362a6332-c000.snappy.parquet",
+  "size": 58171,
+  "sha256": "01fc057437b9dfa30b78a63b6247414d0ef71296c27464b4808dd1b6dbf6b5da"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-23/part-00000-0be60c3d-cc03-4795-b732-49694b768cde-c000.snappy.parquet",
+  "name": "2009-11-23_part-00000-0be60c3d-cc03-4795-b732-49694b768cde-c000.snappy.parquet",
+  "size": 53655,
+  "sha256": "b105bba862e03c0c002313e98ca83cf6da607c03766516d4e401965e05539037"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-24/part-00000-fa426f74-9865-4e5f-ac37-4bc3d112e6cf-c000.snappy.parquet",
+  "name": "2009-11-24_part-00000-fa426f74-9865-4e5f-ac37-4bc3d112e6cf-c000.snappy.parquet",
+  "size": 52135,
+  "sha256": "cd7b3a75008375d55b89ccc59a00f0ba429826b715617df825acaed12c8fd3b8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-25/part-00000-6d53b1fa-0043-48c9-9999-fe237c80c078-c000.snappy.parquet",
+  "name": "2009-11-25_part-00000-6d53b1fa-0043-48c9-9999-fe237c80c078-c000.snappy.parquet",
+  "size": 50463,
+  "sha256": "9018a6a315de0d6ab54694ffdda4b2560c826a0560e424a34b7e2d4bf3043ac6"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-26/part-00000-5eec9db6-9556-45c4-9d82-778c464b8ab8-c000.snappy.parquet",
+  "name": "2009-11-26_part-00000-5eec9db6-9556-45c4-9d82-778c464b8ab8-c000.snappy.parquet",
+  "size": 47913,
+  "sha256": "b88e1c5980fe6e2f77825fa51c73041c027d66dcc439094285a1f07ee33b1b66"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-27/part-00000-a7526396-ba76-440c-a619-77c6d58c5f75-c000.snappy.parquet",
+  "name": "2009-11-27_part-00000-a7526396-ba76-440c-a619-77c6d58c5f75-c000.snappy.parquet",
+  "size": 43145,
+  "sha256": "c09922abe5d2ac30ea7300449fbb4b47127f04d54628f3fca9739ea3cbbfc64d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-28/part-00000-bbd9d110-0646-4e69-839a-88520bc0a7dc-c000.snappy.parquet",
+  "name": "2009-11-28_part-00000-bbd9d110-0646-4e69-839a-88520bc0a7dc-c000.snappy.parquet",
+  "size": 41746,
+  "sha256": "a28903e86d3761bbe6d77f6f38b9dc6451fee8f10761c5c612e478f0a19c14bb"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-29/part-00000-9d8f0389-f588-4a24-8bf8-4a497cfc8dd6-c000.snappy.parquet",
+  "name": "2009-11-29_part-00000-9d8f0389-f588-4a24-8bf8-4a497cfc8dd6-c000.snappy.parquet",
+  "size": 36634,
+  "sha256": "485c7cceade02a78ed51dc98b288095e6d5e49e0b2eca07b4f1746da1dba1eea"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-11-30/part-00000-c6849100-d110-4e95-80e4-3db6d4f12578-c000.snappy.parquet",
+  "name": "2009-11-30_part-00000-c6849100-d110-4e95-80e4-3db6d4f12578-c000.snappy.parquet",
+  "size": 43466,
+  "sha256": "d5114568d713e8b1e455877e61c87a189cf74b0e141ae2cb6e0fc9941aaf7d22"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-01/part-00000-80be9453-eb61-4340-93e9-150d22171e37-c000.snappy.parquet",
+  "name": "2009-12-01_part-00000-80be9453-eb61-4340-93e9-150d22171e37-c000.snappy.parquet",
+  "size": 105905,
+  "sha256": "219341022f44fb96c3a411bb28d62d140c46bfc194e5e8f6846c8ea22fa6acd5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-02/part-00000-bf4a1549-ebb4-4703-be1c-a6f42b867480-c000.snappy.parquet",
+  "name": "2009-12-02_part-00000-bf4a1549-ebb4-4703-be1c-a6f42b867480-c000.snappy.parquet",
+  "size": 52645,
+  "sha256": "4b37b977a69d88477f6ec4ae6de18f1006f9321bce1708891284893c6ee7a0ca"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-03/part-00000-2fdbd143-4d1c-49fb-89a1-4d5453cc3eaa-c000.snappy.parquet",
+  "name": "2009-12-03_part-00000-2fdbd143-4d1c-49fb-89a1-4d5453cc3eaa-c000.snappy.parquet",
+  "size": 49797,
+  "sha256": "5ba148ca4df0e319831a1bad27764a7f39dc8152a27eb5539ac4dd9c3092304d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-04/part-00000-a8cd1373-7d73-4e84-9694-7e81e8d2815f-c000.snappy.parquet",
+  "name": "2009-12-04_part-00000-a8cd1373-7d73-4e84-9694-7e81e8d2815f-c000.snappy.parquet",
+  "size": 25233,
+  "sha256": "162eaa035c2c0648f8543a7e68ff924ebaba6c5e939f2280299a5343e6b14dc2"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-05/part-00000-c8aed4db-ce28-4ecc-909f-b0bef9c50866-c000.snappy.parquet",
+  "name": "2009-12-05_part-00000-c8aed4db-ce28-4ecc-909f-b0bef9c50866-c000.snappy.parquet",
+  "size": 50739,
+  "sha256": "83a015a9fa16f46c25ecd924b6ab105709a449e7e50e5842328aa8cdcd550456"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-06/part-00000-8883fb77-8590-4e05-90dd-40f6251d06cb-c000.snappy.parquet",
+  "name": "2009-12-06_part-00000-8883fb77-8590-4e05-90dd-40f6251d06cb-c000.snappy.parquet",
+  "size": 64029,
+  "sha256": "92127966dc30b5e3b8302a7b53170d7a3a18e0732f50c2da5370ddb126de877b"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-07/part-00000-48c86fa0-46a2-42a5-93a1-50aab9463f6d-c000.snappy.parquet",
+  "name": "2009-12-07_part-00000-48c86fa0-46a2-42a5-93a1-50aab9463f6d-c000.snappy.parquet",
+  "size": 60917,
+  "sha256": "49144faa68cf0a4a714f7d1597d7d26f6a087589019c7bcda2c9b15c8c6a36e4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-08/part-00000-2c00d73d-e968-4477-9640-68de2964b07f-c000.snappy.parquet",
+  "name": "2009-12-08_part-00000-2c00d73d-e968-4477-9640-68de2964b07f-c000.snappy.parquet",
+  "size": 73857,
+  "sha256": "bc9ee06c77c30c67af1b0d9d81039a779c9012eb837c957eadb239da03c1c203"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-09/part-00000-24b0399e-39f2-4c88-9108-0f4d9cd1ef6f-c000.snappy.parquet",
+  "name": "2009-12-09_part-00000-24b0399e-39f2-4c88-9108-0f4d9cd1ef6f-c000.snappy.parquet",
+  "size": 74881,
+  "sha256": "180c3227e8df2c2a8c0fbb908128ce28f0ba3b34bffe059e6690899b2903affc"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-10/part-00000-7295b722-3c02-4faa-8671-cf6688308d6a-c000.snappy.parquet",
+  "name": "2009-12-10_part-00000-7295b722-3c02-4faa-8671-cf6688308d6a-c000.snappy.parquet",
+  "size": 57298,
+  "sha256": "22e9f6564074ff33c84914b258d975176a67437c54a31c3b13a928727ce33956"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-11/part-00000-a81c3fa3-0faa-4c1d-a301-7e0fecbfcfe6-c000.snappy.parquet",
+  "name": "2009-12-11_part-00000-a81c3fa3-0faa-4c1d-a301-7e0fecbfcfe6-c000.snappy.parquet",
+  "size": 60870,
+  "sha256": "daf68ae35ad76b165250f920cd6bc51c415b5bf7c07be6b80f5c0d539627a377"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-12/part-00000-65c875ef-44cf-4f13-8a28-a7d7770240a9-c000.snappy.parquet",
+  "name": "2009-12-12_part-00000-65c875ef-44cf-4f13-8a28-a7d7770240a9-c000.snappy.parquet",
+  "size": 89656,
+  "sha256": "3fc1524aa15e1461f60b40d4688f125edfb295dee58e65c734f7765fae361875"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-13/part-00000-a6b193e2-66fb-453f-b8b0-de6135d5894d-c000.snappy.parquet",
+  "name": "2009-12-13_part-00000-a6b193e2-66fb-453f-b8b0-de6135d5894d-c000.snappy.parquet",
+  "size": 61962,
+  "sha256": "35c161daf95bef5c75e6c8b4d49964acf42af14e5400b78c46c41be009d1d2f0"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-14/part-00000-8ddc8af4-dd32-471c-acfc-6370df5bbd64-c000.snappy.parquet",
+  "name": "2009-12-14_part-00000-8ddc8af4-dd32-471c-acfc-6370df5bbd64-c000.snappy.parquet",
+  "size": 175851,
+  "sha256": "05fd117361c3132713223c83d624128d7340324806905ea370ed60010f5fd147"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-15/part-00000-25d54c4f-95b2-472d-8e7c-8f2395a2b5f7-c000.snappy.parquet",
+  "name": "2009-12-15_part-00000-25d54c4f-95b2-472d-8e7c-8f2395a2b5f7-c000.snappy.parquet",
+  "size": 70164,
+  "sha256": "f6751e0c9cb995dce575d9a840fe1496545b45006342ff3c658c909153155385"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-16/part-00000-07ee0478-853f-48dc-b354-af38e16e8e9b-c000.snappy.parquet",
+  "name": "2009-12-16_part-00000-07ee0478-853f-48dc-b354-af38e16e8e9b-c000.snappy.parquet",
+  "size": 83549,
+  "sha256": "024ea699fb89b0d91c7571832613af82ae4f9b0242e0807574ee04001634c0ea"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-17/part-00000-8260ea4b-2ad5-4ba7-bfc7-a402298c1e33-c000.snappy.parquet",
+  "name": "2009-12-17_part-00000-8260ea4b-2ad5-4ba7-bfc7-a402298c1e33-c000.snappy.parquet",
+  "size": 98881,
+  "sha256": "47437712ae83d0de367b06e577a4ec2c8b5c56b44cf17229a4a52bc37bd008dc"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-18/part-00000-895ca796-365f-46b5-89b9-c0ecec692f25-c000.snappy.parquet",
+  "name": "2009-12-18_part-00000-895ca796-365f-46b5-89b9-c0ecec692f25-c000.snappy.parquet",
+  "size": 113765,
+  "sha256": "28febf58d6cba6488c0d7dde7426ec5ffd826a7136678a48340e141b9001ad5a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-19/part-00000-69d49ec5-a94c-4674-a2bc-d52b95fcab6b-c000.snappy.parquet",
+  "name": "2009-12-19_part-00000-69d49ec5-a94c-4674-a2bc-d52b95fcab6b-c000.snappy.parquet",
+  "size": 108178,
+  "sha256": "b0c820bb62527db648f3d8c0bc181fdfd2a8430cee3045a6de0aeb9d17c9dc84"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-20/part-00000-7381a137-394f-4516-b5dc-d526d81aed44-c000.snappy.parquet",
+  "name": "2009-12-20_part-00000-7381a137-394f-4516-b5dc-d526d81aed44-c000.snappy.parquet",
+  "size": 90045,
+  "sha256": "df93e6502d2d7578944d81ada0a874d1c5fcf16fa7ec87df596d1d066e8ba0a8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-21/part-00000-5219d7b7-19b3-4bf2-a967-de6fb6ef5e53-c000.snappy.parquet",
+  "name": "2009-12-21_part-00000-5219d7b7-19b3-4bf2-a967-de6fb6ef5e53-c000.snappy.parquet",
+  "size": 96944,
+  "sha256": "80844a859d4426d682e5c189f085271dc71d045ddf4fa6f825875630b59d29b7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-22/part-00000-db4ac8e2-79ed-4bf7-8d43-d5976a551d63-c000.snappy.parquet",
+  "name": "2009-12-22_part-00000-db4ac8e2-79ed-4bf7-8d43-d5976a551d63-c000.snappy.parquet",
+  "size": 84285,
+  "sha256": "4da47691466a2844fe966eb692c76a554979c1555381f2e714af0cf4321392a1"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-23/part-00000-4f2be437-6ff4-4ff3-84a8-5c76bf0b7422-c000.snappy.parquet",
+  "name": "2009-12-23_part-00000-4f2be437-6ff4-4ff3-84a8-5c76bf0b7422-c000.snappy.parquet",
+  "size": 79983,
+  "sha256": "6a8953f23eb752df2302f1399fa7398e98244d14754b21ee53ec57fccb6d6f28"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-24/part-00000-e126d4a2-6bbf-401d-aa7f-ca9f30e2ec44-c000.snappy.parquet",
+  "name": "2009-12-24_part-00000-e126d4a2-6bbf-401d-aa7f-ca9f30e2ec44-c000.snappy.parquet",
+  "size": 80665,
+  "sha256": "5b785aa1b13f9d0f4724afa4f64876aafda309df31c2ba8f72b28a745baeb325"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-25/part-00000-32031131-5de5-4608-8929-60c0f6f13b49-c000.snappy.parquet",
+  "name": "2009-12-25_part-00000-32031131-5de5-4608-8929-60c0f6f13b49-c000.snappy.parquet",
+  "size": 85747,
+  "sha256": "f7f01e6555277e417e7eec61a699dac192cfdc90230034099fad9999509c54ac"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-26/part-00000-de84b0bd-22d7-489f-8cdc-d19151c44d90-c000.snappy.parquet",
+  "name": "2009-12-26_part-00000-de84b0bd-22d7-489f-8cdc-d19151c44d90-c000.snappy.parquet",
+  "size": 89973,
+  "sha256": "85924e81189fafd700e98ff32f731423e8cc54d16b496b105b6c5f0d8dc8426a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-27/part-00000-400fa301-d59c-4005-8fd3-f90cf16d8815-c000.snappy.parquet",
+  "name": "2009-12-27_part-00000-400fa301-d59c-4005-8fd3-f90cf16d8815-c000.snappy.parquet",
+  "size": 93144,
+  "sha256": "afd4134f621f77097293b35da52bc9d1bbe6474d2683ba7246e604f965c7b666"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-28/part-00000-8d3ed0e8-20a1-4500-ac65-e7277d9ef318-c000.snappy.parquet",
+  "name": "2009-12-28_part-00000-8d3ed0e8-20a1-4500-ac65-e7277d9ef318-c000.snappy.parquet",
+  "size": 72413,
+  "sha256": "98c5cde40657ecb91928fda6f892de181e573474f5f4603c0f05f262deb78ba8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-29/part-00000-9162fbd3-aaf5-4bde-a086-d81281ada399-c000.snappy.parquet",
+  "name": "2009-12-29_part-00000-9162fbd3-aaf5-4bde-a086-d81281ada399-c000.snappy.parquet",
+  "size": 88491,
+  "sha256": "17bdb1c39bb54ca46ea84839ab022189ed5ab3b661252bf4b56b6d21e3bacab9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-30/part-00000-ec57f0e7-0e0d-47ea-aa09-e714bad05c75-c000.snappy.parquet",
+  "name": "2009-12-30_part-00000-ec57f0e7-0e0d-47ea-aa09-e714bad05c75-c000.snappy.parquet",
+  "size": 74732,
+  "sha256": "e37ba38e4e06136069a0188845414d587d94a2c1d4a450d9a4861cb5191a2952"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2009-12-31/part-00000-9d8dd69b-bc88-43f3-80fe-35b14f77dd66-c000.snappy.parquet",
+  "name": "2009-12-31_part-00000-9d8dd69b-bc88-43f3-80fe-35b14f77dd66-c000.snappy.parquet",
+  "size": 72899,
+  "sha256": "bc0f045cc8b80f0336815680f18136888f41debc96802db89935be737a74a634"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-01/part-00000-5d8fab92-0c8d-4af8-8fd9-659d127b4d14-c000.snappy.parquet",
+  "name": "2010-01-01_part-00000-5d8fab92-0c8d-4af8-8fd9-659d127b4d14-c000.snappy.parquet",
+  "size": 76684,
+  "sha256": "8558e3f51daaac80eb78e18ca1c732741a081bd1af931ae67cf52a4b8c256c21"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-02/part-00000-0c36b1f0-0127-41f2-88fb-65071cef15d1-c000.snappy.parquet",
+  "name": "2010-01-02_part-00000-0c36b1f0-0127-41f2-88fb-65071cef15d1-c000.snappy.parquet",
+  "size": 67153,
+  "sha256": "9565156f2c2f196c131db4304fb60cbeb5ade37f61e286183a5d3e1ba8f548b4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-03/part-00000-ef241cab-5eda-4132-9b7a-94ee5605f532-c000.snappy.parquet",
+  "name": "2010-01-03_part-00000-ef241cab-5eda-4132-9b7a-94ee5605f532-c000.snappy.parquet",
+  "size": 95194,
+  "sha256": "31674e7d6e1b1075f15faf9759833ac0ed21050041c7997d3f8f72f68941f12a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-04/part-00000-9d319a55-2408-4070-af41-c90d61ac9c9f-c000.snappy.parquet",
+  "name": "2010-01-04_part-00000-9d319a55-2408-4070-af41-c90d61ac9c9f-c000.snappy.parquet",
+  "size": 128261,
+  "sha256": "a7a38eed3c6e59f4ae29b4a7adb177540cba40095ef1acb88f611d6ea3b58f70"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-05/part-00000-7b322505-feb5-411f-805d-16e6367f499e-c000.snappy.parquet",
+  "name": "2010-01-05_part-00000-7b322505-feb5-411f-805d-16e6367f499e-c000.snappy.parquet",
+  "size": 101079,
+  "sha256": "16784c4b9997024bc81ac9c7e946d0c63118fafa1b0f74c42c0e11da260be701"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-06/part-00000-b7acd2e1-aa02-4dc9-939d-1b9b17018748-c000.snappy.parquet",
+  "name": "2010-01-06_part-00000-b7acd2e1-aa02-4dc9-939d-1b9b17018748-c000.snappy.parquet",
+  "size": 84916,
+  "sha256": "72a09c9a3ea3731c32eff12f3987ebfea9cde468d9f55bd31643bc83339976b5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-07/part-00000-ec1860bb-f52b-4f33-a0b5-aaadeafb7d7e-c000.snappy.parquet",
+  "name": "2010-01-07_part-00000-ec1860bb-f52b-4f33-a0b5-aaadeafb7d7e-c000.snappy.parquet",
+  "size": 80639,
+  "sha256": "54385c58169ef128404e936a3c21890cc747244fb90be07eb42f14615a5a8c1a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-08/part-00000-36415dd2-4731-461a-b1af-05f1182507f6-c000.snappy.parquet",
+  "name": "2010-01-08_part-00000-36415dd2-4731-461a-b1af-05f1182507f6-c000.snappy.parquet",
+  "size": 80183,
+  "sha256": "cf2f0678e12b7c8c8218f21a87b824814d85bdf994445a70684d06e16b5c8e8e"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-09/part-00000-ec964f78-8758-424f-9583-7ba83aa9e58a-c000.snappy.parquet",
+  "name": "2010-01-09_part-00000-ec964f78-8758-424f-9583-7ba83aa9e58a-c000.snappy.parquet",
+  "size": 79187,
+  "sha256": "9ce6a4ca1b40f0185ed2390016f0a2023b9dcf509bc8fa3c7f58af81f58ee1a3"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-10/part-00000-64f9ef79-6474-49e1-8fa1-94402d3231c1-c000.snappy.parquet",
+  "name": "2010-01-10_part-00000-64f9ef79-6474-49e1-8fa1-94402d3231c1-c000.snappy.parquet",
+  "size": 97599,
+  "sha256": "27dae8d84d065690527a5eb93d7d79bc281ab9da86f3c5c0023504ea6874d4c5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-11/part-00000-94412a51-5e2a-4b61-93ad-14b29723d246-c000.snappy.parquet",
+  "name": "2010-01-11_part-00000-94412a51-5e2a-4b61-93ad-14b29723d246-c000.snappy.parquet",
+  "size": 82994,
+  "sha256": "da7068bfdffe666490d62c35a5842597ea8f235833ca6ca89b94f41d29922a5c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-12/part-00000-3693b682-c3fc-4bac-a3c7-5a065a524416-c000.snappy.parquet",
+  "name": "2010-01-12_part-00000-3693b682-c3fc-4bac-a3c7-5a065a524416-c000.snappy.parquet",
+  "size": 161393,
+  "sha256": "b2587d4341da8841446d60218232c66520fc58481a054d183a1ceee5fbba0480"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-13/part-00000-7cc0a101-38dd-4da8-910f-41fd998df518-c000.snappy.parquet",
+  "name": "2010-01-13_part-00000-7cc0a101-38dd-4da8-910f-41fd998df518-c000.snappy.parquet",
+  "size": 92534,
+  "sha256": "a78bf90f4d4c07cb3eeabc783d4aba6c3d8803462d71ba8d4ce64f52efb3e424"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-14/part-00000-485e4faa-7597-4022-b9d0-97d2b03dde0b-c000.snappy.parquet",
+  "name": "2010-01-14_part-00000-485e4faa-7597-4022-b9d0-97d2b03dde0b-c000.snappy.parquet",
+  "size": 85762,
+  "sha256": "15189867990d1e672ff7c291576ad2625a6ca3416197e3325478c69732d5630f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-15/part-00000-ab2afdc5-72c4-4f11-a542-fd5834cc7ba1-c000.snappy.parquet",
+  "name": "2010-01-15_part-00000-ab2afdc5-72c4-4f11-a542-fd5834cc7ba1-c000.snappy.parquet",
+  "size": 81707,
+  "sha256": "0a9a099b58e4c33d42778065ab9f51c16fd8c8b84304138751ff34ac75501c33"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-16/part-00000-a1a72427-9eb8-45d6-acfe-51496bfdaf3d-c000.snappy.parquet",
+  "name": "2010-01-16_part-00000-a1a72427-9eb8-45d6-acfe-51496bfdaf3d-c000.snappy.parquet",
+  "size": 75637,
+  "sha256": "cb63e0d280ad922833dd5581d0d61bb1a01fd0ac5bc760b9b0d443d23b9e6137"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-17/part-00000-9022cbf6-fe54-4cea-b0ab-8359cb95e656-c000.snappy.parquet",
+  "name": "2010-01-17_part-00000-9022cbf6-fe54-4cea-b0ab-8359cb95e656-c000.snappy.parquet",
+  "size": 69976,
+  "sha256": "01ab06ee8dc4ab778760763234c1733afde1eb93ea91fd419f18d4aad36746aa"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-18/part-00000-1b81bced-5193-4614-9d05-bafe7b661d58-c000.snappy.parquet",
+  "name": "2010-01-18_part-00000-1b81bced-5193-4614-9d05-bafe7b661d58-c000.snappy.parquet",
+  "size": 74446,
+  "sha256": "6d70a353323f27649d2705863c88b0ace23e0128a44f41f271855e65546a4626"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-19/part-00000-22f91b82-b145-4049-84fb-77f231e45c45-c000.snappy.parquet",
+  "name": "2010-01-19_part-00000-22f91b82-b145-4049-84fb-77f231e45c45-c000.snappy.parquet",
+  "size": 66180,
+  "sha256": "ad588a1331b96570764a58f7779059696121e528ece67fc469d31d87dbee030d"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-20/part-00000-6086a235-49d1-483c-85cc-a0004b9720c1-c000.snappy.parquet",
+  "name": "2010-01-20_part-00000-6086a235-49d1-483c-85cc-a0004b9720c1-c000.snappy.parquet",
+  "size": 82560,
+  "sha256": "628eeced97b9fd1f1edee6d6f8a06c44eac55f2050e048d5a6d1835254ab60f4"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-21/part-00000-7f784bba-8578-49fd-a560-586b9f9a3ee0-c000.snappy.parquet",
+  "name": "2010-01-21_part-00000-7f784bba-8578-49fd-a560-586b9f9a3ee0-c000.snappy.parquet",
+  "size": 108147,
+  "sha256": "1d759e75fc8ab46b003845ce779d00be3f9476a44cae22ce21a59b17fac03f1a"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-22/part-00000-26859d58-ce6b-483f-9d11-6d8591607e14-c000.snappy.parquet",
+  "name": "2010-01-22_part-00000-26859d58-ce6b-483f-9d11-6d8591607e14-c000.snappy.parquet",
+  "size": 79162,
+  "sha256": "3b7cc6437907e67ac09d9767e4f991fbe3c9850119872042c5288fcea4302c06"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-23/part-00000-f44bde39-3749-4941-afc8-9ab5ce0eec35-c000.snappy.parquet",
+  "name": "2010-01-23_part-00000-f44bde39-3749-4941-afc8-9ab5ce0eec35-c000.snappy.parquet",
+  "size": 91397,
+  "sha256": "2e509e1d7337bb430b97cfb82aeaaf52efd4c6d0ed76cb395f11202d72665b16"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-24/part-00000-95f5b381-9dfe-474d-a22f-5e213def5098-c000.snappy.parquet",
+  "name": "2010-01-24_part-00000-95f5b381-9dfe-474d-a22f-5e213def5098-c000.snappy.parquet",
+  "size": 87467,
+  "sha256": "3579ec4a600a9116cda74a420f00668a267e3afcfe40b7bacd4fd30fc6e81310"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-25/part-00000-404e4672-c9c3-4368-ade7-6a1896575a8a-c000.snappy.parquet",
+  "name": "2010-01-25_part-00000-404e4672-c9c3-4368-ade7-6a1896575a8a-c000.snappy.parquet",
+  "size": 135879,
+  "sha256": "e33b25a0b5391e5eecf0681f4f729ca5ee4a6af3efda5841aa6a701037ceb430"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-26/part-00000-8616f886-0262-4aa3-8ce3-6b424fdb0b29-c000.snappy.parquet",
+  "name": "2010-01-26_part-00000-8616f886-0262-4aa3-8ce3-6b424fdb0b29-c000.snappy.parquet",
+  "size": 115529,
+  "sha256": "14340b91a0d2f47f631bfe9ccddac021d7f715b800a30169c32d5a79ecc407ea"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-27/part-00000-cdea56cd-02ab-4258-88ad-1ffa222a915b-c000.snappy.parquet",
+  "name": "2010-01-27_part-00000-cdea56cd-02ab-4258-88ad-1ffa222a915b-c000.snappy.parquet",
+  "size": 97423,
+  "sha256": "f067088df426b340bdedf84277defa895b47dda89067f5a9a2925879102503a9"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-28/part-00000-389157da-064f-4f46-9f57-575772f0a9c1-c000.snappy.parquet",
+  "name": "2010-01-28_part-00000-389157da-064f-4f46-9f57-575772f0a9c1-c000.snappy.parquet",
+  "size": 104456,
+  "sha256": "c698edf1ccc02174680eaf3e6cb7244594de45aac42d6b0e8ab69581bf74a874"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-29/part-00000-011c613a-cfb4-445f-9cb4-e27395e665a0-c000.snappy.parquet",
+  "name": "2010-01-29_part-00000-011c613a-cfb4-445f-9cb4-e27395e665a0-c000.snappy.parquet",
+  "size": 113409,
+  "sha256": "a6eb176bb35d71302b4d0c74dff1754f3764489efe7f6d57cf9040945de331f8"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-30/part-00000-670f770f-c594-45ae-a55c-d33b201dbb47-c000.snappy.parquet",
+  "name": "2010-01-30_part-00000-670f770f-c594-45ae-a55c-d33b201dbb47-c000.snappy.parquet",
+  "size": 125466,
+  "sha256": "221bcba1085247b5fdbc1a4ede3782f028f3c9c25710534764ab2a3c99e10769"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-01-31/part-00000-537b139d-a276-43ca-ba26-12809db504db-c000.snappy.parquet",
+  "name": "2010-01-31_part-00000-537b139d-a276-43ca-ba26-12809db504db-c000.snappy.parquet",
+  "size": 98104,
+  "sha256": "7654e33e28f5a8e39913520264f91d54e55930eb88dee2596173744e64c51d24"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-01/part-00000-e428cec5-c8b5-47d1-82e2-2228b6a56704-c000.snappy.parquet",
+  "name": "2010-02-01_part-00000-e428cec5-c8b5-47d1-82e2-2228b6a56704-c000.snappy.parquet",
+  "size": 112456,
+  "sha256": "ba0e4c33654dd062a2b9e738efeb00074fd35283b9a6d81c694a379b7f661232"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-02/part-00000-50db8140-cc8d-4191-af65-ca8d4cd80b0b-c000.snappy.parquet",
+  "name": "2010-02-02_part-00000-50db8140-cc8d-4191-af65-ca8d4cd80b0b-c000.snappy.parquet",
+  "size": 88712,
+  "sha256": "2be97d456d8c024cb2c17a270cced99e14fdee145c4ba105865156f113b28a04"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-03/part-00000-db59bfbe-6a88-4250-accb-5673fd1fa4bd-c000.snappy.parquet",
+  "name": "2010-02-03_part-00000-db59bfbe-6a88-4250-accb-5673fd1fa4bd-c000.snappy.parquet",
+  "size": 142786,
+  "sha256": "86997b4b7890b5539baf4b85bdc2bb0d6be243860399390d658bb5eb96ae9a03"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-04/part-00000-9f70649d-28bb-4852-9a04-7af1e7542c9d-c000.snappy.parquet",
+  "name": "2010-02-04_part-00000-9f70649d-28bb-4852-9a04-7af1e7542c9d-c000.snappy.parquet",
+  "size": 137579,
+  "sha256": "85989c1f2b4ab53600e1a39646136b317ca632e9bf91c59f759b8eda4b7a60c5"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-05/part-00000-5bb2ed2a-8423-4271-96a4-07e2adc3398e-c000.snappy.parquet",
+  "name": "2010-02-05_part-00000-5bb2ed2a-8423-4271-96a4-07e2adc3398e-c000.snappy.parquet",
+  "size": 203377,
+  "sha256": "686cc7f9f252d59915819169f5444d75188eeeb7202541d9fa9bc99e65f5b4d7"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-06/part-00000-646fb4ef-2380-4e2d-a322-a35efd526379-c000.snappy.parquet",
+  "name": "2010-02-06_part-00000-646fb4ef-2380-4e2d-a322-a35efd526379-c000.snappy.parquet",
+  "size": 118391,
+  "sha256": "6cb07f85ac5efd3919ca9904f2cb65c8da5dd6f3bd862c18bf8131c7b8bf802c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-07/part-00000-3242959b-3318-4cd2-84e0-a448c560ce75-c000.snappy.parquet",
+  "name": "2010-02-07_part-00000-3242959b-3318-4cd2-84e0-a448c560ce75-c000.snappy.parquet",
+  "size": 120808,
+  "sha256": "4b01545c6149ac4c7fcfd1885a71d935d29849fc02fc6a0d00e22e93f1b5b21f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-08/part-00000-405fa823-0cd2-4077-803c-f74655f18822-c000.snappy.parquet",
+  "name": "2010-02-08_part-00000-405fa823-0cd2-4077-803c-f74655f18822-c000.snappy.parquet",
+  "size": 154494,
+  "sha256": "9a1f49af835cfb9bc2ed29446c1e4b4dc159a57cf526a52aaeea9aa692dda16f"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-09/part-00000-b8590182-96a7-4b0e-894f-963d99982020-c000.snappy.parquet",
+  "name": "2010-02-09_part-00000-b8590182-96a7-4b0e-894f-963d99982020-c000.snappy.parquet",
+  "size": 251110,
+  "sha256": "8e2d8b02aeba878a45fbe38579048915fe54bb1aa19d036221bdb7ba80a10b08"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-10/part-00000-47725dff-52c8-48f1-a45f-980566f2f1c9-c000.snappy.parquet",
+  "name": "2010-02-10_part-00000-47725dff-52c8-48f1-a45f-980566f2f1c9-c000.snappy.parquet",
+  "size": 296496,
+  "sha256": "12f272552beb65a47959e8dddf1e1c9c6ad6fe5ca6b782737a0db07c8feb811c"
+ },
+ {
+  "key": "v1.0/btc/transactions/date=2010-02-11/part-00000-e8857fc9-2b61-4457-8986-ad86de7a9435-c000.snappy.parquet",
+  "name": "2010-02-11_part-00000-e8857fc9-2b61-4457-8986-ad86de7a9435-c000.snappy.parquet",
+  "size": 120520,
+  "sha256": "5cbf4ca9896cea16d29ef0f16eadf7c0951bee21a78de743d554b91bbe2166a7"
+ }
+]

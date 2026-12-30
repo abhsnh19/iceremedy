@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same table, different answers</title>
+<style>
+:root{--bg:#f6f7f7;--panel:#fff;--ink:#17211f;--soft:#5b6865;--line:#d5dbd9;--rowoff:#dfe5e3;--right:#1f6f78;--wrong:#c2361b;--wrongbg:#fbe9e4;--focus:#1f6f78;--btn:#17211f;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121716;--panel:#1a211f;--ink:#e6ecea;--soft:#9aa8a4;--line:#313b38;--rowoff:#2b3532;--right:#5cb8c2;--wrong:#ff7a5c;--wrongbg:#3a211b;--focus:#5cb8c2;--btn:#e6ecea;--btnink:#121716}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{padding:20px 24px 14px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+h1{font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
+h2{font-size:15px;margin:0 0 10px}
+header p{margin:4px 0 0;color:var(--soft);max-width:62ch}
+main{display:grid;grid-template-columns:minmax(290px,360px) minmax(0,1fr);gap:16px;padding:0 24px 32px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+main>div{display:grid;gap:16px;min-width:0}
+button,select,input{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px;min-height:36px;max-width:100%}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--ink)}button:disabled{opacity:.5;cursor:default}
+button.main{background:var(--btn);color:var(--btnink);border-color:var(--btn);font-weight:600}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=text]{width:8ch}input[type=number]{width:7ch}
+ol{list-style:none;margin:0 0 14px;padding:0}
+ol li{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);transition:opacity .4s}
+ol li .n{width:2ch;text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
+ol li .t{flex:1;min-width:0;overflow-wrap:anywhere}
+ol li button{border:0;min-height:28px;padding:2px 8px;color:var(--soft)}
+li.trying{background:var(--rowoff)}li.gone{opacity:.4}li.gone .t{text-decoration:line-through}li.needed .t{font-weight:600}
+.tag{color:var(--soft);font-size:13px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;font-weight:600;margin-bottom:10px}
+.readers{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
+.reader{border:1px solid var(--line);border-radius:8px;padding:12px;min-width:0}
+.reader.bad{border-color:var(--wrong);background:var(--wrongbg)}
+.reader h3{margin:0;font-size:15px}.reader .v{color:var(--soft);font-size:13px}
+.reader .c{font-size:22px;font-weight:650;margin:8px 0 0;font-variant-numeric:tabular-nums}
+.reader .d{margin:0 0 10px;font-size:13px}.bad .d{color:var(--wrong);font-weight:600}
+.err{font:12px/1.4 ui-monospace,monospace;overflow-wrap:anywhere;max-height:9em;overflow:auto}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,9px);gap:2px}
+.cells i,.key i{width:9px;height:9px;border-radius:2px;background:var(--rowoff);display:inline-block}
+i.yes{background:var(--right)!important}
+i.extra{background:var(--wrong)!important;border-radius:50%!important}
+i.miss{background:transparent!important;border:2px solid var(--wrong)}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--soft);font-size:13px;margin-top:12px}
+.stale{opacity:.45}
+#data{border:0;padding:0}#data:not([open]) summary{margin:0}
+.find{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.find p{margin:0;min-width:0;flex:1 1 260px;overflow-wrap:anywhere}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13px}th,td{padding:4px 12px 4px 0;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.scroll{overflow-x:auto}
+.reader .row{margin-top:12px}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.files li{border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;min-width:0}
+.files li.bad{background:var(--wrongbg);border-color:var(--wrong)}.files li.new{border-color:var(--right)}
+.files strong,.files span{display:block}
+#whyBody p{margin:0 0 8px;max-width:75ch}
+.riskgrid{margin:0 0 6px}.riskgrid th:first-child{font-weight:600}.riskgrid td{padding:2px 6px 2px 0}
+.riskgrid button{min-height:28px;padding:2px 8px;font-size:13px;width:100%;text-align:left;color:var(--soft);border-color:transparent}
+.riskgrid button.hit{color:var(--wrong);background:var(--wrongbg);font-weight:600}
+.riskgrid button.alarm{color:var(--ink);border:1px dashed var(--soft)}
+.riskgrid button.missed{color:var(--panel);background:var(--wrong);font-weight:600}
+.riskgrid button[aria-pressed=true]{outline:2px solid var(--focus)}
+#riskBody h3{font-size:14px;margin:14px 0 2px}#riskBody h3:first-child{margin-top:0}#riskBody p{margin:0 0 6px;color:var(--soft);font-size:13px}
+#status{min-height:1.5em;color:var(--soft);margin:10px 0 14px}#status.bad{color:var(--wrong)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Same table, different answers</h1>
+  <p>An answer should depend on the rows in a table, not on how they got there. Run a history, then explain, predict and repair the answers that go wrong.</p></div>
+  <div class="row"><label for="preset">Example</label><select id="preset"></select></div>
+</header>
+<main>
+  <div>
+  <section>
+    <h2 id="histTitle">Table history</h2>
+    <ol id="steps"></ol>
+    <div class="row"><button class="main" id="run">Run history</button><button id="undo" hidden>Bring back full history</button></div>
+    <p id="status" role="status"></p>
+    <p id="aboutReal" class="tag" style="white-space:normal" hidden>Bitcoin transactions from the AWS Public Blockchain Data, one file per day. The files are unchanged. The Iceberg table around them is ours.</p>
+    <details open id="adder"><summary>Add a step</summary>
+      <div class="row"><select id="kind" aria-label="Kind of step">
+        <option value="append">Add rows</option><option value="delete">Delete rows</option><option value="add">Add column</option>
+        <option value="rename">Rename column</option><option value="widen">Widen type</option><option value="drop">Drop column</option><option value="compact">Compact files</option>
+      </select><span id="fields" class="row"></span><button id="addStep">Add</button></div>
+    </details>
+  </section>
+  </div>
+  <div>
+  <section id="compare">
+    <h2>Question</h2>
+    <div class="row"><select id="question" aria-label="Question"></select>
+      <span class="tag">or ask your own:</span>
+      <select id="qcol" aria-label="Column"></select>
+      <select id="qop" aria-label="Comparison"><option value="lt">&lt;</option><option value="gt">&gt;</option><option value="eq">=</option><option value="ne">!=</option><option value="le">&lt;=</option><option value="ge">&gt;=</option><option value="in">in</option><option value="not_in">not in</option><option value="is_null">is null</option><option value="not_null">is not null</option></select>
+      <input type="text" id="qval" aria-label="Value" value="50"><button id="ask">Ask</button></div>
+    <div class="readers" id="readers"></div>
+    <p id="unit" class="tag" hidden>Each mark is one daily file, not one row.</p>
+    <div class="key"><span><i class="yes"></i> returned, correct</span><span><i class="extra"></i> returned, should not be</span><span><i class="miss"></i> missing</span><span><i></i> correctly left out</span></div>
+  </section>
+  <section id="why" hidden><h2 id="whyTitle"></h2><div id="whyBody"></div></section>
+  <section id="risk" hidden><h2>Predicted from metadata, then checked</h2><div id="riskBody"></div></section>
+  <section><h2 id="findTitle">Disagreements</h2><div id="findings"></div></section>
+  <section><details id="data"><summary>Rows in the table</summary><div class="scroll" id="rows"></div></details></section>
+  </div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const A=(n,seed,writer='spark')=>({op:'append',writer,n,seed});
+const C=(...t)=>t.map((x,i)=>[i,'c'+i,x]);
+const presets=[
+ {name:'A column added later',plan:{initial:C('int','string'),ops:[A(60,.31),{op:'delete',mod:7,rem:2},A(40,.52,'rust'),{op:'rename',uid:1,name:'label'},{op:'add',uid:2,name:'price',type:'double',default:null},A(50,.77),{op:'widen',uid:0},A(30,.12)]},q:{column:'price',op:'lt',value:'10'}},
+ {name:'A column with a default value',plan:{initial:C('int','float'),ops:[A(60,.11),{op:'widen',uid:1},{op:'add',uid:2,name:'tier',type:'int',default:'7'},{op:'delete',mod:9,rem:4},A(50,.42),{op:'compact'},{op:'add',uid:3,name:'score',type:'int',default:'25'},A(40,.64)]},q:{column:'score',op:'eq',value:'25'}},
+ {name:'A schema change after the last write',plan:{initial:C('int','double'),ops:[A(60,.21),{op:'delete',mod:5,rem:1},A(40,.33,'rust'),{op:'widen',uid:0},{op:'add',uid:2,name:'region',type:'string',default:null}]},q:{column:'region',op:'is_null'}},
+ {name:'PyIceberg: a column added later',plan:{initial:C('int','string'),ops:[A(50,.44),{op:'add',uid:2,name:'rating',type:'int',default:null},A(40,.58),{op:'delete',mod:6,rem:1},A(30,.91,'rust')]},q:{column:'rating',op:'ne',value:'50'}},
+ {name:'Real files: Bitcoin transactions',plan:{real:true,initial:[[1,'fee','double'],[2,'input_value','double'],[3,'output_value','double']],ops:[]},q:{column:'fee',op:'lt',value:'0.01'}},
+ {name:'Random history',random:true}];
+let plan=null,question=null,result=null,sel=0,busy=false,stale=false,before=null,shr=null,diag=null,fixed=null,readers=[],types=[];
+const widened=t=>({int:'bigint',float:'double'})[t]||(t.startsWith('decimal')&&+t.slice(8).split(',')[0]<=14?`decimal(${+t.slice(8).split(',')[0]+4},2)`:null);
+function live(ops=plan.ops){const m=new Map(plan.initial.map(([u,n,t])=>[u,[n,t]]));
+ for(const o of ops){const c=m.get(o.uid);
+  if(o.op==='add'&&![...m.values()].some(v=>v[0]===o.name))m.set(o.uid,[o.name,o.type]);
+  else if(o.op==='rename'&&c)c[0]=o.name;else if(o.op==='drop'&&c&&m.size>1)m.delete(o.uid);else if(o.op==='widen'&&c&&widened(c[1]))c[1]=widened(c[1]);}
+ return m}
+function text(o,i){const m=live(plan.ops.slice(0,i)),c=m.get(o.uid);
+ if(['rename','drop','widen'].includes(o.op)&&!c)return o.op[0].toUpperCase()+o.op.slice(1)+' (skipped: that column is gone)';
+ return {append:()=>`Add ${o.n} rows with ${o.writer==='rust'?'Rust':'Spark'}`,delete:()=>`Delete rows where id % ${o.mod} = ${o.rem}`,
+ add:()=>`Add column ${o.name} (${o.type}${o.default!=null&&o.default!==''?', default '+o.default:''})`,rename:()=>`Rename ${c[0]} to ${o.name}`,
+ drop:()=>`Drop column ${c[0]}`,widen:()=>`Widen ${c[0]} from ${c[1]} to ${widened(c[1])||c[1]}`,compact:()=>'Compact files'}[o.op]()}
+function say(t,bad=false){$('status').textContent=t;$('status').className=bad?'bad':''}
+const REAL=['Create table: 17 columns, no fee or input_value','Register 4 daily files, January 3 to 11, 2009','Add columns fee, input_value and inputs','Register 396 daily files, up to February 11, 2010'];
+function drawReal(){$('steps').replaceChildren(...REAL.map((t,i)=>el('li',{},el('span',{className:'n',textContent:i}),el('span',{className:'t',textContent:t}))));
+ $('histTitle').textContent='Table history, real files';$('undo').hidden=true;$('run').disabled=busy||!readers.length;drawFields()}
+function drawSteps(){$('adder').hidden=!!plan.real;$('aboutReal').hidden=!plan.real;if(plan.real)return drawReal();const box=$('steps');box.replaceChildren(el('li',{},el('span',{className:'n',textContent:'0'}),el('span',{className:'t',textContent:'Create table: id, '+plan.initial.map(c=>`${c[1]} ${c[2]}`).join(', ')})));
+ plan.ops.forEach((o,i)=>{const li=el('li',{},el('span',{className:'n',textContent:i+1}),el('span',{className:'t',textContent:text(o,i)}));
+  if(shr){const s=shr.removed.includes(i)?'gone':shr.needed.includes(i)?'needed':shr.trying===i?'trying':'';li.className=s;li.append(el('span',{className:'tag',textContent:{gone:'not needed',needed:'needed',trying:'testing without it'}[s]||''}))}
+  else{const b=el('button',{textContent:'Remove',disabled:busy,onclick:()=>{plan.ops.splice(i,1);changed()}});b.setAttribute('aria-label','Remove step '+(i+1));li.append(b)}
+  box.append(li)});
+ $('histTitle').textContent=`Table history, ${plan.ops.length} step${plan.ops.length===1?'':'s'}`;$('undo').hidden=!before||busy;$('run').disabled=busy||!readers.length;drawFields()}
+function drawFields(){const k=$('kind').value,f=$('fields'),keep={};f.querySelectorAll('[id]').forEach(e=>keep[e.id]=e.value);
+ const cols=[...live()],pick=(id,opts,label)=>{const s=el('select',{id});s.setAttribute('aria-label',label);opts.forEach(([v,t])=>s.append(el('option',{value:v,textContent:t})));return s};
+ const inp=(id,type,value,label)=>{const e=el('input',{id,type,value});e.setAttribute('aria-label',label);return e};
+ const free=()=>{let i=2;const used=new Set(plan.ops.map(o=>o.name).concat(plan.initial.map(c=>c[1])));while(used.has('c'+i))i++;return 'c'+i};
+ const colpick=(list)=>pick('fcol',list.map(([u,[n]])=>[u,n]),'Column');
+ f.replaceChildren(...({append:()=>[inp('fn','number',40,'Number of rows'),pick('fw',[['spark','with Spark'],['rust','with Rust']],'Writer')],
+  delete:()=>['id %',inp('fm','number',7,'Divisor'),'=',inp('fr','number',3,'Remainder')],
+  add:()=>[inp('fname','text',free(),'Column name'),pick('ft',types.map(t=>[t,t]),'Type'),'default',inp('fd','text','','Default value, optional')],
+  rename:()=>[colpick(cols),'to',inp('fname','text',free(),'New name')],widen:()=>[colpick(cols.filter(([,c])=>widened(c[1])))],drop:()=>[colpick(cols)],compact:()=>[]})[k]());
+ for(const id in keep){const e=$(id);if(e&&id!=='fname'&&(e.tagName!=='SELECT'||[...e.options].some(o=>o.value===keep[id])))e.value=keep[id]}
+ const q=$('qcol'),old=q.value;q.replaceChildren(...cols.map(([,[n]])=>el('option',{value:n,textContent:n})));if(cols.some(([,c])=>c[0]===old))q.value=old;
+ $('addStep').disabled=busy;$('ask').disabled=busy||!readers.length;$('preset').disabled=busy}
+function changed(){stale=!!result;diag=null;before=null;say(stale?'The history changed. Run it again to update the answers.':'');draw()}
+const label=id=>{const r=readers.find(x=>x.id===id);return r?`${r.name} ${r.version}`:id};
+const count=(n,one,many=one+'s')=>`${n} ${n===1?one:many}`;
+const isWrong=(r,i)=>{const a=result.answers[r][i];if(result.real)return !!(a.error||a.extra||a.missing);return !Array.isArray(a)||a.join()!==result.expected[i].join()};
+const anyWrong=i=>readers.some(r=>isWrong(r.id,i));
+function draw(){drawSteps();drawAnswers();drawFindings();drawWhy();drawRisk()}
+const cellGrid=(marks,titles,name)=>{const c=el('div',{className:'cells'});c.setAttribute('role','img');c.setAttribute('aria-label',name);marks.forEach((m,i)=>c.append(el('i',{className:m,title:titles[i]})));return c};
+const fileList=(files,mark,item)=>result.real?cellGrid(files.map(mark),files.map(f=>`${f.day}: ${count(f.rows,'row')}`),`${files.length} files`):el('ul',{className:'files'},...files.map(item));
+const note=t=>result.real?[el('p',{className:'tag',textContent:t})]:[];
+function drawWhy(){const d=diag&&diag.sql===result?.questions[sel]?diag:null,f=fixed;$('why').hidden=!(d||f)||stale;if($('why').hidden)return;const box=$('whyBody');
+ if(f){const n=f.files.filter(x=>x.rewritten).length,left=result.risk[f.reader].filter((x,i)=>isWrong(f.reader,i)).length;
+  $('whyTitle').textContent='After the repair';
+  box.replaceChildren(el('p',{textContent:n?`Rewrote ${n} of ${count(f.files.length,'file')} for ${label(f.reader)}. The other files were not touched.`:`No file needed rewriting for ${label(f.reader)}. A new snapshot was enough, because it records the table's current columns.`}),
+   el('p',{textContent:f.everything?(left?`${count(left,'question')} still wrong.`:'Every question asked of this table is now answered correctly.'):(isWrong(f.reader,sel)?'This answer is still wrong.':'This answer is now correct.')+(left?` ${count(left,'other question')} still wrong, because only this question was repaired.`:'')}),
+   ...note('Each square is a daily file. Bright squares were rewritten, the others were not touched.'),fileList(f.files,x=>x.rewritten?'yes':'',(x,i)=>el('li',{className:x.rewritten?'new':''},el('strong',{textContent:'File '+(i+1)}),el('span',{textContent:count(x.rows,'row')}),el('span',{textContent:x.rewritten?'Rewritten':'Not touched'}))),
+   el('div',{className:'row',style:'margin-top:12px'},...(left?[el('button',{textContent:'Repair the whole table',disabled:busy,onclick:()=>go('repair',{reader:f.reader,everything:true})})]:[]),el('button',{textContent:'Back to the damaged table',disabled:busy,onclick:()=>{question=ask(sel);go('run')}})));return}
+ $('whyTitle').textContent=`Why ${label(d.reader)} gets ${d.sql} wrong`;
+ if(d.note)return box.replaceChildren(el('p',{textContent:'A clean copy of the table, with no history, fails too. So the history is not the cause.'}));
+ const bad=d.files.filter(x=>x.cause),causes=[...new Set(bad.map(x=>x.cause.join(', and ')))];
+ box.replaceChildren(...(causes.length?causes.map(c=>{const n=bad.filter(x=>x.cause.join(', and ')===c).length;return el('p',{},el('strong',{textContent:`${n} of ${count(d.files.length,'file')}: `}),c+'.')}):[el('p',{textContent:'No cause was confirmed.'})]),
+  ...(causes.length?[el('p',{textContent:'Confirmed: a small test table with only that history fails the same way, and one without it does not.'})]:[]),
+  ...note('Each mark is a daily file. Circles are the files that cause the wrong rows.'),fileList(d.files,x=>x.cause?'extra':'',(x,i)=>el('li',{className:x.cause?'bad':''},el('strong',{textContent:'File '+(i+1)}),el('span',{textContent:count(x.rows,'row')}),el('span',{textContent:x.wrong_rows?count(x.wrong_rows,'wrong row'):x.cause?'Makes the read fail':'No wrong rows'}))))}
+function drawRisk(){$('risk').hidden=!result||stale;if($('risk').hidden)return;const box=$('riskBody'),ops=[['eq','='],['ne','!='],['gt','>'],['ge','>='],['lt','<'],['le','<='],['in','in'],['not_in','not in'],['is_null','is null'],['not_null','is not null']],out=[];
+ for(const id in result.risk){const risk=result.risk[id],n=risk.length,bad=risk.map((_,i)=>isWrong(id,i)),at=risk.filter(x=>x).length,hit=risk.filter((x,i)=>x&&bad[i]).length,missed=risk.filter((x,i)=>!x&&bad[i]).length;
+  out.push(el('h3',{textContent:label(id)}),el('p',{textContent:at||missed?`${at} of ${n} questions predicted to be at risk; ${hit} of them went wrong. ${missed?missed+' failed without warning.':'Nothing else did.'}`:`None of the ${n} questions is at risk, and none went wrong.`}));
+  if(!at&&!missed)continue;
+  const t=el('table',{className:'riskgrid'},el('tr',{},el('th',{textContent:'Column'}),...ops.map(o=>el('th',{textContent:o[1]}))));
+  for(const [col] of result.columns.slice(1)){const tr=el('tr',{},el('th',{textContent:col}));
+   for(const [op] of ops){const td=el('td'),all=result.predicates.map((p,i)=>i).filter(i=>result.predicates[i].column===col&&result.predicates[i].op===op);
+    if(all.length){const i=all.includes(sel)?sel:all.find(i=>bad[i])??all.find(i=>risk[i])??all[0],k=risk[i]?(bad[i]?'hit':'alarm'):(bad[i]?'missed':'');
+     const b=el('button',{className:k,textContent:{hit:'Wrong',alarm:'Correct',missed:'Missed'}[k]||'Safe',title:result.questions[i]+(risk[i]?`: ${risk[i]} of ${count(result.files,'file')} at risk`:''),disabled:busy,onclick:()=>{sel=i;question=null;drawAnswers();drawWhy();drawRisk()}});
+     b.setAttribute('aria-pressed',i===sel);td.append(b)}tr.append(td)}t.append(tr)}
+  out.push(el('div',{className:'scroll'},t));
+  if(hit)out.push(el('button',{textContent:`Repair the whole table for ${label(id)}`,disabled:busy,onclick:()=>go('repair',{reader:id,everything:true})}))}
+ out.push(el('div',{className:'key'},el('span',{},el('b',{textContent:'Wrong'}),' at risk, and it went wrong'),el('span',{},el('b',{textContent:'Correct'}),' at risk, but the answer was correct'),el('span',{},el('b',{textContent:'Safe'}),' not at risk, and correct')));
+ box.replaceChildren(...out)}
+const ask=i=>{const p=result.predicates[i];return {column:p.column,op:p.op,value:p.values??p.value}};
+function drawAnswers(){$('compare').classList.toggle('stale',stale||busy);const box=$('readers');
+ if(!result){box.replaceChildren(...readers.map(r=>el('div',{className:'reader'},el('h3',{textContent:r.name}),el('div',{className:'v',textContent:r.version}),el('p',{className:'d',textContent:'No answer yet'}))));$('question').replaceChildren(el('option',{textContent:'Run the history first'}));$('question').disabled=true;$('rows').replaceChildren();return}
+ $('question').disabled=busy;$('question').replaceChildren(...result.questions.map((s,i)=>el('option',{value:i,textContent:'Which rows have '+s+'?'+(anyWrong(i)?'  (they disagree)':'')})));$('question').value=sel;
+ const want=new Set(result.real?[]:result.expected[sel]),acts=r=>el('div',{className:'row'},...(fixed?[]:[el('button',{textContent:'Explain',disabled:busy||stale,onclick:()=>go('explain',{reader:r.id})})]),...(result.risk[r.id]?[el('button',{textContent:'Repair',disabled:busy||stale,onclick:()=>go('repair',{reader:r.id})})]:[]));
+ const lacking=new Set(result.lacks);$('unit').hidden=!result.real;
+ box.replaceChildren(...readers.map(r=>{const a=result.answers[r.id][sel],card=el('div',{className:'reader'},el('h3',{textContent:r.name}),el('div',{className:'v',textContent:r.version}));
+  if(result.real&&!a.error){const n=x=>x.toLocaleString('en-US');if(a.extra||a.missing)card.classList.add('bad');
+   card.append(el('p',{className:'c',textContent:`${n(a.n)} rows`}),el('p',{className:'d',textContent:a.extra||a.missing?[a.extra&&`${n(a.extra)} too many`,a.missing&&`${n(a.missing)} missing`].filter(Boolean).join(', '):'Correct'}),
+    cellGrid([...a.cells].map(c=>({y:'yes',x:'extra',m:'miss'})[c]||''),result.days.map(d=>d+(lacking.has(d)?': no fee column':'')),`${a.n} rows returned, ${a.extra} wrong, ${a.missing} missing`));
+   if(a.extra||a.missing)card.append(acts(r));return card}
+  if(!Array.isArray(a)){card.classList.add('bad');card.append(el('p',{className:'c',textContent:'Error'}),el('p',{className:'d',textContent:'Could not answer'}),el('div',{className:'err',textContent:a.error}),acts(r));return card}
+  const got=new Set(a),extra=a.filter(i=>!want.has(i)).length,miss=[...want].filter(i=>!got.has(i)).length;
+  if(extra||miss)card.classList.add('bad');
+  card.append(el('p',{className:'c',textContent:`${a.length} row${a.length===1?'':'s'}`}),el('p',{className:'d',textContent:extra||miss?[extra&&`${extra} too many`,miss&&`${miss} missing`].filter(Boolean).join(', '):'Correct'}));
+  const cells=el('div',{className:'cells'});cells.setAttribute('role','img');cells.setAttribute('aria-label',`${a.length} rows returned, ${extra} wrong, ${miss} missing`);
+  for(const row of result.rows){const id=+row[0],g=got.has(id),w=want.has(id);cells.append(el('i',{className:g?(w?'yes':'extra'):(w?'miss':''),title:result.columns.map((c,i)=>`${c[0]}: ${row[i]??'null'}`).join('\n')}))}
+  card.append(cells);if(extra||miss)card.append(acts(r));return card}));
+ const t=el('table'),shown=result.rows.slice(0,200);t.append(el('tr',{},...result.columns.map(c=>el('th',{textContent:c.join(' ')}))),...shown.map(r=>el('tr',{},...r.map(v=>el('td',{textContent:v??'null'})))));
+ $('rows').replaceChildren(el('p',{className:'tag',textContent:`${shown.length} of ${result.total||result.rows.length} rows, as read by Java`}),t)}
+function drawFindings(){const box=$('findings'),n=result?result.findings.length:0;$('findTitle').textContent=result?(n?`Disagreements, ${n}`:'No disagreements'):'Disagreements';
+ if(!result)return box.replaceChildren(el('p',{className:'tag',textContent:'Problems found in the answers appear here.'}));
+ if(!n)return box.replaceChildren(el('p',{className:'tag',textContent:`All ${readers.length} readers agree on every question asked of this table.`}));
+ box.replaceChildren(...result.findings.map(f=>{const r=readers.find(x=>x.id===f.reader),label=r?`${r.name} ${r.version}`:f.reader;
+  const show=el('button',{textContent:'Show',disabled:busy||stale,onclick:()=>{sel=f.question;question=null;drawAnswers();drawWhy();drawRisk();$('compare').scrollIntoView({behavior:'smooth',block:'nearest'})}});
+  const small=el('button',{textContent:'Shrink',hidden:!!fixed||result.real,disabled:busy||stale,onclick:()=>go('shrink',f)});
+  const detail=f.rule==='filter'?f.detail.replace(/: (\d+) rows, full read implies (\d+)/,' returns $1 rows, should be $2'):`${f.rule}: ${f.detail.slice(0,160)}`;
+  return el('div',{className:'find'},el('p',{},el('strong',{textContent:label}),el('br'),detail),el('div',{className:'row'},...(f.question!=null?[show]:[]),small))}))}
+async function go(kind,target){if(busy)return;busy=true;const full=structuredClone(plan);if(kind==='shrink')shr={trying:null,removed:[],needed:[]};else if(kind==='run')before=null;
+ const started=performance.now(),qs=result&&result.questions[sel],fix=kind==='explain'||kind==='repair',q=fix&&ask(sel);draw();say('Starting');
+ try{const r=await fetch('/api/job',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,plan,target,...(fix?{...target,question:q}:{question:kind==='run'?question:null})})});
+  const sent=await r.json();if(!r.ok)throw Error(sent.error);let j;
+  for(;;){await new Promise(f=>setTimeout(f,300));const p=await fetch('/api/job?'+sent.job);if(!p.ok)throw Error('The demo server stopped answering.');j=await p.json();if(j.state==='failed')throw Error(j.say);
+   if(shr&&j.state!=='done'){shr=j;drawSteps();const d=j.removed.length+j.needed.length;say(j.trying!=null?`Testing step ${d+1} of ${full.ops.length}: does it still fail without step ${j.trying+1}?`:'Reading the shorter history')}else say(j.say);
+   if(j.state==='done')break}
+  const secs=((performance.now()-started)/1000).toFixed(0);
+  if(kind==='explain'){diag={...j.diagnosis,reader:target.reader,sql:qs};say(`Explained in ${secs} s.`);busy=false;draw();$('why').scrollIntoView({behavior:'smooth',block:'nearest'});return}
+  result=j.result;stale=false;sel=0;diag=null;fixed=kind==='repair'?{reader:target.reader,everything:!!target.everything,files:j.repaired}:null;
+  if(kind==='repair'){sel=Math.max(0,result.questions.indexOf(qs));say(`Repaired and checked in ${secs} s.`)}else
+  if(kind==='shrink'){before=full;plan=j.plan;question=null;const f=result.findings.find(f=>f.reader===target.reader&&f.rule===target.rule&&f.history===target.history);if(f&&f.question!=null)sel=f.question;say(`Shrunk from ${full.ops.length} steps to ${plan.ops.length} in ${secs} s. The same failure remains.`)}
+  else{if(!question){const k=qs?result.questions.indexOf(qs):-1,f=result.findings.find(f=>f.question!=null);sel=k>=0?k:f?f.question:Math.max(0,result.questions.findIndex((_,i)=>anyWrong(i)))}say(`Done in ${secs} s.`)}
+ }catch(e){say(e.message,true);if(kind==='run')stale=!!result}
+ busy=false;shr=null;draw()}
+$('kind').onchange=drawFields;$('run').onclick=()=>go('run');
+$('undo').onclick=()=>{plan=before;before=null;go('run')};
+$('question').onchange=e=>{sel=+e.target.value;question=null;drawAnswers();drawWhy();drawRisk()};
+$('ask').onclick=()=>{question={column:$('qcol').value,op:$('qop').value,value:$('qval').value};go('run')};
+$('qop').onchange=e=>$('qval').hidden=e.target.value.includes('null');
+$('addStep').onclick=()=>{const k=$('kind').value,v=id=>$(id)&&$(id).value,o={op:k};
+ if(k==='append')Object.assign(o,{n:Math.max(1,Math.min(100,+v('fn')||40)),writer:v('fw'),seed:Math.random()});
+ if(k==='delete')Object.assign(o,{mod:Math.max(2,Math.min(50,+v('fm')||7)),rem:Math.max(0,+v('fr')||0)});
+ if(k==='add'){Object.assign(o,{uid:1+Math.max(...plan.initial.map(c=>c[0]),...plan.ops.map(x=>x.uid??0)),name:v('fname').trim(),type:v('ft'),default:v('fd').trim()||null});if([...live().values()].some(c=>c[0]===o.name))return say(`The table already has a column ${o.name}.`,true)}
+ if(['rename','widen','drop'].includes(k)){if(!v('fcol'))return say('No column can take that step.',true);o.uid=+v('fcol')}
+ if(k==='rename'){o.name=v('fname').trim();if([...live().values()].some(c=>c[0]===o.name))return say(`The table already has a column ${o.name}.`,true)}
+ if(k==='drop'&&live().size<2)return say('The table needs at least one column besides id.',true);
+ if(plan.ops.length>=20)return say('A history can have up to 20 steps.',true);
+ plan.ops.push(o);changed()};
+async function load(i){const p=presets[i];try{plan=p.random?await(await fetch('/api/random')).json():structuredClone(p.plan)}catch{return say('The demo server is not answering.',true)}question=p.q||null;result=null;diag=fixed=null;stale=false;before=null;sel=0;if(p.q){draw();$('qcol').value=p.q.column;$('qop').value=p.q.op;$('qval').value=p.q.value||'';$('qval').hidden=p.q.op.includes('null')}say('');draw()}
+$('preset').append(...presets.map((p,i)=>el('option',{value:i,textContent:p.name})));$('preset').onchange=e=>load(+e.target.value);
+(async()=>{await load(0);for(;;){let s;try{s=await(await fetch('/api/status')).json()}catch{say('The demo server is not answering.',true);await new Promise(f=>setTimeout(f,2000));continue}
+ types=s.types;if(s.error)return say(s.error,true);if(s.ready){readers=s.readers;say('Ready.');draw();return}drawFields();say('Starting the libraries. This takes about a minute.');await new Promise(f=>setTimeout(f,1000))}})();
+</script>
+</body>
+</html>
