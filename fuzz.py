@@ -142,7 +142,7 @@ def execute(libs, table, plan):
     history = {u: set() for u in live}
     failures, next_id, seen_names = [], 0, {n for n, _ in live.values()}
     columns = lambda: [["id", "bigint"]] + [list(v) for v in live.values()]
-    libs.java(do="create", table=table, columns=columns())
+    libs.java(do="create", table=table, columns=columns(), partitioned_by=plan.get("partitioned_by"))
     for op in plan["ops"]:
         kind, u = op["op"], op.get("uid")
         if kind == "append":
@@ -219,6 +219,25 @@ def parse(kind, value):
     if kind in ("float", "double"):
         return float(value)
     return Decimal(value) if kind.startswith("decimal") else value
+
+
+def combine(key, parts):
+    """A filter that joins several questions. key: "all" (AND) or "any" (OR)."""
+    word = {"all": " AND ", "any": " OR "}[key]
+    return {key: parts, "sql": word.join(f"({p['sql']})" for p in parts), "py": word.join(f"({p.get('py', p['sql'])})" for p in parts)}
+
+
+def parts_of(p):
+    return [q for part in p.get("all") or p.get("any") for q in parts_of(part)] if "all" in p or "any" in p else [p]
+
+
+def matches_row(p, row, names):
+    """Without NOT, "unknown" and "false" both leave a row out, so two values are enough."""
+    if "all" in p:
+        return all(matches_row(q, row, names) for q in p["all"])
+    if "any" in p:
+        return any(matches_row(q, row, names) for q in p["any"])
+    return matches(p, row[names.index(p["column"])])
 
 
 def matches(p, value):

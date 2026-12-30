@@ -89,6 +89,13 @@ async fn main() -> Result<()> {
 }
 
 fn predicate(p: &Value) -> Result<Predicate> {
+    for (key, all) in [("all", true), ("any", false)] {
+        if let Some(parts) = p[key].as_array() {
+            let mut parts = parts.iter().map(predicate).collect::<Result<Vec<_>>>()?.into_iter();
+            let first = parts.next().ok_or("empty filter")?;
+            return Ok(parts.fold(first, |a, b| if all { a.and(b) } else { a.or(b) }));
+        }
+    }
     let text = |key: &str| p[key].as_str().unwrap_or_default();
     let column = Reference::new(text("column"));
     let op = text("op");

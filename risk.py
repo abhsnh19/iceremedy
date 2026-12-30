@@ -52,7 +52,7 @@ def truth_of(libs, table, described):
 def outcome(answer, rows, names, p):
     if isinstance(answer, dict):
         return "error"
-    want = [r[0] for r in rows if fuzz.matches(p, r[names.index(p["column"])])]
+    want = [r[0] for r in rows if fuzz.matches_row(p, r, names)]
     return "ok" if sorted(int(i) for i in answer) == want else "wrong rows"
 
 

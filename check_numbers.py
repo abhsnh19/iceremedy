@@ -37,4 +37,14 @@ check("Bitcoin repair: share of bytes", {round(100 * x["bytes"] / x["bytes_total
 found = load("cause-finder/explanations.jsonl")
 groups = [g for x in found for g in x["diagnosis"]["groups"]]
 check("explained: tables, failures, file groups, confirmed", (len({x["seed"] for x in found}), len(found), len(groups), sum(bool(g["cause"]) for g in groups)), (41, 320, 367, 367))
+joined = load("joined-filters/final-*.jsonl")
+asked = [q for t in joined for q in t["questions"] if q["kind"] != "single"]
+failed = [q for q in asked if q["outcome"] != "ok"]
+check("joined filters: tables, answers, failures", (len(joined), len(asked), len(failed)), (120, 18512, 2374))
+check("joined filters: missed, false alarms", (sum(not q["risk"] for q in failed), sum(q["risk"] and q["outcome"] == "ok" for q in asked)), (0, 499))
+repairs = [x for t in joined for x in t["repairs"]]
+check("joined filters: repairs tried, worked", (len(repairs), sum(x["after"] == "ok" and x["same_rows"] for x in repairs)), (179, 179))
+model = load("reference-check/model.jsonl")
+check("Java against rows computed without Iceberg: tables, same", (len(model), sum(x["same"] for x in model)), (60, 60))
+
 raise SystemExit(f"{bad} numbers differ" if bad else print("All numbers match the paper."))
