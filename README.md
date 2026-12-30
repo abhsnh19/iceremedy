@@ -43,6 +43,12 @@ Iceberg Java 1.12.0 on Spark 4.0.5 (the reference), PyIceberg 0.12.0, DuckDB 2.0
 Filters on one column of flat, unpartitioned tables. Java's reading of a table is trusted as correct. The rules know seven kinds
 of history. Repair rewrites table files: this is a research prototype, so do not point it at a production table.
 
+- **Unique key.** Explaining a wrong answer needs a column with a unique value per row; the code expects it to be named `id`.
+- **Wide tables.** The tool uses the value counts that Iceberg keeps per file and column. By default Iceberg collects them for the
+  first 100 columns only, so predictions for later columns can be wrong.
+- **Older snapshots.** A repair changes the current table only. Time travel to an older snapshot still reads the old files, and a
+  later schema change can bring new risk.
+
 ## Credits
 The bugs shown were reported by others: apache/iceberg-rust#3355 and apache/iceberg-python#4613.
 Bitcoin files: AWS Public Blockchain Data. Claude, an AI model by Anthropic, helped write this code.
